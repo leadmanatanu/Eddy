@@ -37,7 +37,7 @@ namespace _8F.Services
         {
             if (!_serialPort.IsOpen)
             {
-                _serialPort.Open();
+                DeviceCOM.OpenSerialPort(_serialPort, recordFailure: false);
                 Console.WriteLine($"Serial port {_serialPort.PortName} opened at {_serialPort.BaudRate} baud.");
             }
         }

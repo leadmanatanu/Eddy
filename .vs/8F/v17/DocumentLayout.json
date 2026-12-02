@@ -3,8 +3,92 @@
   "WorkspaceRootPath": "D:\\New folder\\Eddy\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\services\\implementations\\modbusslaveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\services\\implementations\\modbusslaveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\services\\implementations\\serialportmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\services\\implementations\\serialportmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\services\\implementations\\devicecommunicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\services\\implementations\\devicecommunicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\app.config.backup_original||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\app.config.backup_original||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\viewmodels\\menuitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\viewmodels\\menuitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{350A8496-3660-49F9-9662-7F031FBEFE8D}|ConfigurationKeyGenerator\\ConfigurationKeyGenerator.csproj|d:\\new folder\\eddy\\configurationkeygenerator\\models\\producttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{350A8496-3660-49F9-9662-7F031FBEFE8D}|ConfigurationKeyGenerator\\ConfigurationKeyGenerator.csproj|solutionrelative:configurationkeygenerator\\models\\producttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{350A8496-3660-49F9-9662-7F031FBEFE8D}|ConfigurationKeyGenerator\\ConfigurationKeyGenerator.csproj|d:\\new folder\\eddy\\configurationkeygenerator\\services\\configurationfileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{350A8496-3660-49F9-9662-7F031FBEFE8D}|ConfigurationKeyGenerator\\ConfigurationKeyGenerator.csproj|solutionrelative:configurationkeygenerator\\services\\configurationfileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{350A8496-3660-49F9-9662-7F031FBEFE8D}|ConfigurationKeyGenerator\\ConfigurationKeyGenerator.csproj|d:\\new folder\\eddy\\configurationkeygenerator\\services\\jsonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{350A8496-3660-49F9-9662-7F031FBEFE8D}|ConfigurationKeyGenerator\\ConfigurationKeyGenerator.csproj|solutionrelative:configurationkeygenerator\\services\\jsonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3630F22-8D06-47F3-9616-DDA65EABC578}|MachineInfo\\MachineInfo.csproj|d:\\new folder\\eddy\\machineinfo\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3630F22-8D06-47F3-9616-DDA65EABC578}|MachineInfo\\MachineInfo.csproj|solutionrelative:machineinfo\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3630F22-8D06-47F3-9616-DDA65EABC578}|MachineInfo\\MachineInfo.csproj|d:\\new folder\\eddy\\machineinfo\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3630F22-8D06-47F3-9616-DDA65EABC578}|MachineInfo\\MachineInfo.csproj|solutionrelative:machineinfo\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3630F22-8D06-47F3-9616-DDA65EABC578}|MachineInfo\\MachineInfo.csproj|d:\\new folder\\eddy\\machineinfo\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3630F22-8D06-47F3-9616-DDA65EABC578}|MachineInfo\\MachineInfo.csproj|solutionrelative:machineinfo\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\services\\implementations\\remoteshutdownservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\services\\implementations\\remoteshutdownservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\services\\implementations\\barcodescanner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\services\\implementations\\barcodescanner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\8f.uitests\\obj\\release\\net8.0-windows\\.netcoreapp,version=v8.0.assemblyattributes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\8f.uitests\\obj\\release\\net8.0-windows\\.netcoreapp,version=v8.0.assemblyattributes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\scratch\\hashtest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\scratch\\hashtest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\scratch\\hashtest\\obj\\debug\\net8.0-windows\\hashtest.assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\scratch\\hashtest\\obj\\debug\\net8.0-windows\\hashtest.assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\New folder\\Eddy\\8F\\obj\\Release\\net8.0-windows\\8F_1bq4nz2e_wpftmp.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:8F\\obj\\Release\\net8.0-windows\\8F_1bq4nz2e_wpftmp.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\8f.uitests\\obj\\release\\net8.0-windows\\8f.uitests.assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\8f.uitests\\obj\\release\\net8.0-windows\\8f.uitests.assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\models\\frequency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\models\\frequency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{350A8496-3660-49F9-9662-7F031FBEFE8D}|ConfigurationKeyGenerator\\ConfigurationKeyGenerator.csproj|d:\\new folder\\eddy\\configurationkeygenerator\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -15,20 +99,8 @@
       "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\views\\freq.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\services\\configsnapshotservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\services\\configsnapshotservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\testresults\\cs02_profile.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\testresults\\cs02_profile.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\scripts\\script.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\scripts\\script.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\scripts\\eddyshorter_complete_db_script.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
-      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\scripts\\eddyshorter_complete_db_script.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\scratch\\verify_hash.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}",
@@ -63,10 +135,6 @@
       "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\models\\graphdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\app.config.backup_original||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\app.config.backup_original||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\8f.uitests\\bin\\release\\net8.0-windows\\scripts\\script.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\8f.uitests\\bin\\release\\net8.0-windows\\scripts\\script.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
@@ -79,16 +147,8 @@
       "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\8f.uitests\\bin\\debug\\net8.0-windows\\scripts\\script.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\8f.uitests\\bin\\debug\\net8.0-windows\\8f.exe.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\8f.uitests\\bin\\debug\\net8.0-windows\\8f.exe.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\8f.uitests\\bin\\debug\\net8.0-windows\\8f.dll.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\8f.uitests\\bin\\debug\\net8.0-windows\\8f.dll.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\viewmodels\\menuitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\viewmodels\\menuitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{69C9E8AC-BE56-11AE-DD7C-80876BA529A0}|EddyFaster\\EddyFaster.csproj|d:\\new folder\\eddy\\eddyfaster\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -115,16 +175,8 @@
       "RelativeMoniker": "D:0:0:{A4DFACD0-6A3B-4B2C-8D2A-719F7E95EB5C}|Eddy\\Eddy.csproj|solutionrelative:eddy\\viewmodels\\classes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\services\\implementations\\devicecommunicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\services\\implementations\\devicecommunicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\scratch\\patch_menu_vm.py||{3B902123-F8A7-4915-9F01-361F908088D0}",
       "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\scratch\\patch_menu_vm.py||{3B902123-F8A7-4915-9F01-361F908088D0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\models\\systemsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\models\\systemsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\models\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -171,10 +223,6 @@
       "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\models\\frequencycount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\models\\frequency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\models\\frequency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\models\\frequ.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\models\\frequ.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -195,16 +243,8 @@
       "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\models\\elliplse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\models\\currentprofilestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\models\\currentprofilestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\models\\counter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\models\\counter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\models\\configchangelogentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\models\\configchangelogentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\models\\batchdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -223,28 +263,12 @@
       "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\models\\autoellipseresultrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\services\\channelindexhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\services\\channelindexhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\viewmodels\\freqviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\viewmodels\\freqviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\services\\implementations\\serialportmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\services\\implementations\\serialportmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\viewmodels\\operatormasterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\viewmodels\\operatormasterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\services\\implementations\\modbusslaveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\services\\implementations\\modbusslaveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -257,18 +281,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\scratch\\hashtest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\scratch\\hashtest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\scratch\\hashtest\\obj\\debug\\net8.0-windows\\hashtest.assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\scratch\\hashtest\\obj\\debug\\net8.0-windows\\hashtest.assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\views\\exportprofilepickerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -313,10 +325,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\services\\implementations\\licensingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\services\\implementations\\licensingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\services\\implementations\\barcodescanner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\services\\implementations\\barcodescanner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\repositories\\interfaces\\iinspectionlogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -436,10 +444,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\views\\partconfig.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\views\\partconfig.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|d:\\new folder\\eddy\\8f\\scripts\\eddyshorter_complete_db_script.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
-      "RelativeMoniker": "D:0:0:{3EB7831D-29D0-4274-B997-B603EC15C8B5}|8F\\8F.csproj|solutionrelative:8f\\scripts\\eddyshorter_complete_db_script.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
     }
   ],
   "DocumentGroupContainers": [
@@ -449,7 +453,7 @@
       "DocumentGroups": [
         {
           "DockedHeight": 299,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -457,46 +461,263 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 6,
               "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "D:\\New folder\\Eddy\\ConfigurationKeyGenerator\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "ConfigurationKeyGenerator\\MainWindow.xaml.cs",
-              "ToolTip": "D:\\New folder\\Eddy\\ConfigurationKeyGenerator\\MainWindow.xaml.cs",
-              "RelativeToolTip": "ConfigurationKeyGenerator\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Views\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "8F\\Views\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\New folder\\Eddy\\8F\\Views\\MainWindow.xaml.cs",
+              "RelativeToolTip": "8F\\Views\\MainWindow.xaml.cs",
+              "ViewState": "AgIAADgCAAAAAAAAAAApwEgCAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-19T12:06:32.088Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-02T05:22:37.659Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "CS02_Profile.json",
-              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\TestResults\\CS02_Profile.json",
-              "RelativeDocumentMoniker": "8F\\TestResults\\CS02_Profile.json",
-              "ToolTip": "D:\\New folder\\Eddy\\8F\\TestResults\\CS02_Profile.json",
-              "RelativeToolTip": "8F\\TestResults\\CS02_Profile.json",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBMAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-19T11:55:21.972Z",
+              "Title": "App.config.backup_original",
+              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\App.config.backup_original",
+              "RelativeDocumentMoniker": "8F\\App.config.backup_original",
+              "ToolTip": "D:\\New folder\\Eddy\\8F\\App.config.backup_original",
+              "RelativeToolTip": "8F\\App.config.backup_original",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAvwCAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-20T12:01:07.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SerialPortManager.cs",
+              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Services\\Implementations\\SerialPortManager.cs",
+              "RelativeDocumentMoniker": "8F\\Services\\Implementations\\SerialPortManager.cs",
+              "ToolTip": "D:\\New folder\\Eddy\\8F\\Services\\Implementations\\SerialPortManager.cs",
+              "RelativeToolTip": "8F\\Services\\Implementations\\SerialPortManager.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAwA0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-31T07:14:35.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ModbusSlaveService.cs",
+              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Services\\Implementations\\ModbusSlaveService.cs",
+              "RelativeDocumentMoniker": "8F\\Services\\Implementations\\ModbusSlaveService.cs",
+              "ToolTip": "D:\\New folder\\Eddy\\8F\\Services\\Implementations\\ModbusSlaveService.cs",
+              "RelativeToolTip": "8F\\Services\\Implementations\\ModbusSlaveService.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAAwJMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T04:12:24.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\App.config",
+              "RelativeDocumentMoniker": "8F\\App.config",
+              "ToolTip": "D:\\New folder\\Eddy\\8F\\App.config",
+              "RelativeToolTip": "8F\\App.config",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAFoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-10-31T06:35:37.949Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "ConfigSnapshotService.cs",
-              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Services\\ConfigSnapshotService.cs",
-              "RelativeDocumentMoniker": "8F\\Services\\ConfigSnapshotService.cs",
-              "ToolTip": "D:\\New folder\\Eddy\\8F\\Services\\ConfigSnapshotService.cs",
-              "RelativeToolTip": "8F\\Services\\ConfigSnapshotService.cs",
-              "ViewState": "AgIAAGYAAAAAAAAAAAAiwKMAAAA5AAAAAAAAAA==",
+              "Title": "DeviceCommunicationService.cs",
+              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Services\\Implementations\\DeviceCommunicationService.cs",
+              "RelativeDocumentMoniker": "8F\\Services\\Implementations\\DeviceCommunicationService.cs",
+              "ToolTip": "D:\\New folder\\Eddy\\8F\\Services\\Implementations\\DeviceCommunicationService.cs",
+              "RelativeToolTip": "8F\\Services\\Implementations\\DeviceCommunicationService.cs",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAhwAMBAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-19T11:54:56.627Z",
+              "WhenOpened": "2026-11-02T07:14:20.202Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
+              "Title": "MenuItemViewModel.cs",
+              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\ViewModels\\MenuItemViewModel.cs",
+              "RelativeDocumentMoniker": "8F\\ViewModels\\MenuItemViewModel.cs",
+              "ToolTip": "D:\\New folder\\Eddy\\8F\\ViewModels\\MenuItemViewModel.cs",
+              "RelativeToolTip": "8F\\ViewModels\\MenuItemViewModel.cs",
+              "ViewState": "AgIAAPAAAAAAAAAAAAAQwDoBAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T09:17:07.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductType.cs",
+              "DocumentMoniker": "D:\\New folder\\Eddy\\ConfigurationKeyGenerator\\Models\\ProductType.cs",
+              "RelativeDocumentMoniker": "ConfigurationKeyGenerator\\Models\\ProductType.cs",
+              "ToolTip": "D:\\New folder\\Eddy\\ConfigurationKeyGenerator\\Models\\ProductType.cs",
+              "RelativeToolTip": "ConfigurationKeyGenerator\\Models\\ProductType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T11:14:00.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ConfigurationFileService.cs",
+              "DocumentMoniker": "D:\\New folder\\Eddy\\ConfigurationKeyGenerator\\Services\\ConfigurationFileService.cs",
+              "RelativeDocumentMoniker": "ConfigurationKeyGenerator\\Services\\ConfigurationFileService.cs",
+              "ToolTip": "D:\\New folder\\Eddy\\ConfigurationKeyGenerator\\Services\\ConfigurationFileService.cs",
+              "RelativeToolTip": "ConfigurationKeyGenerator\\Services\\ConfigurationFileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T11:04:31.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "JsonService.cs",
+              "DocumentMoniker": "D:\\New folder\\Eddy\\ConfigurationKeyGenerator\\Services\\JsonService.cs",
+              "RelativeDocumentMoniker": "ConfigurationKeyGenerator\\Services\\JsonService.cs",
+              "ToolTip": "D:\\New folder\\Eddy\\ConfigurationKeyGenerator\\Services\\JsonService.cs",
+              "RelativeToolTip": "ConfigurationKeyGenerator\\Services\\JsonService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T11:13:51.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\New folder\\Eddy\\MachineInfo\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "MachineInfo\\AssemblyInfo.cs",
+              "ToolTip": "D:\\New folder\\Eddy\\MachineInfo\\AssemblyInfo.cs",
+              "RelativeToolTip": "MachineInfo\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T11:03:42.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\New folder\\Eddy\\MachineInfo\\App.xaml.cs",
+              "RelativeDocumentMoniker": "MachineInfo\\App.xaml.cs",
+              "ToolTip": "D:\\New folder\\Eddy\\MachineInfo\\App.xaml.cs",
+              "RelativeToolTip": "MachineInfo\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T11:03:39.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\New folder\\Eddy\\MachineInfo\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MachineInfo\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\New folder\\Eddy\\MachineInfo\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MachineInfo\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T11:03:13.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RemoteShutdownService.cs",
+              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Services\\Implementations\\RemoteShutdownService.cs",
+              "RelativeDocumentMoniker": "8F\\Services\\Implementations\\RemoteShutdownService.cs",
+              "ToolTip": "D:\\New folder\\Eddy\\8F\\Services\\Implementations\\RemoteShutdownService.cs",
+              "RelativeToolTip": "8F\\Services\\Implementations\\RemoteShutdownService.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T06:46:17.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "HashTest.AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\scratch\\HashTest\\obj\\Debug\\net8.0-windows\\HashTest.AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "8F\\scratch\\HashTest\\obj\\Debug\\net8.0-windows\\HashTest.AssemblyInfo.cs",
+              "ToolTip": "D:\\New folder\\Eddy\\8F\\scratch\\HashTest\\obj\\Debug\\net8.0-windows\\HashTest.AssemblyInfo.cs",
+              "RelativeToolTip": "8F\\scratch\\HashTest\\obj\\Debug\\net8.0-windows\\HashTest.AssemblyInfo.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAUwBMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T11:11:03.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\scratch\\HashTest\\Program.cs",
+              "RelativeDocumentMoniker": "8F\\scratch\\HashTest\\Program.cs",
+              "ToolTip": "D:\\New folder\\Eddy\\8F\\scratch\\HashTest\\Program.cs",
+              "RelativeToolTip": "8F\\scratch\\HashTest\\Program.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAAAGYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T05:32:33.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GlobalUsings.cs",
+              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\GlobalUsings.cs",
+              "RelativeDocumentMoniker": "8F\\GlobalUsings.cs",
+              "ToolTip": "D:\\New folder\\Eddy\\8F\\GlobalUsings.cs",
+              "RelativeToolTip": "8F\\GlobalUsings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T11:17:09.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": ".NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\8F.UiTests\\obj\\Release\\net8.0-windows\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "RelativeDocumentMoniker": "8F\\8F.UiTests\\obj\\Release\\net8.0-windows\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "ToolTip": "D:\\New folder\\Eddy\\8F\\8F.UiTests\\obj\\Release\\net8.0-windows\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "RelativeToolTip": "8F\\8F.UiTests\\obj\\Release\\net8.0-windows\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T15:09:52.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BarcodeScanner.cs",
+              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Services\\Implementations\\BarcodeScanner.cs",
+              "RelativeDocumentMoniker": "8F\\Services\\Implementations\\BarcodeScanner.cs",
+              "ToolTip": "D:\\New folder\\Eddy\\8F\\Services\\Implementations\\BarcodeScanner.cs",
+              "RelativeToolTip": "8F\\Services\\Implementations\\BarcodeScanner.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T11:01:50.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "8F.UiTests.AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\8F.UiTests\\obj\\Release\\net8.0-windows\\8F.UiTests.AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "8F\\8F.UiTests\\obj\\Release\\net8.0-windows\\8F.UiTests.AssemblyInfo.cs",
+              "ToolTip": "D:\\New folder\\Eddy\\8F\\8F.UiTests\\obj\\Release\\net8.0-windows\\8F.UiTests.AssemblyInfo.cs",
+              "RelativeToolTip": "8F\\8F.UiTests\\obj\\Release\\net8.0-windows\\8F.UiTests.AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T15:09:59.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "8F_1bq4nz2e_wpftmp.AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\obj\\Release\\net8.0-windows\\8F_1bq4nz2e_wpftmp.AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "8F\\obj\\Release\\net8.0-windows\\8F_1bq4nz2e_wpftmp.AssemblyInfo.cs",
+              "ToolTip": "D:\\New folder\\Eddy\\8F\\obj\\Release\\net8.0-windows\\8F_1bq4nz2e_wpftmp.AssemblyInfo.cs",
+              "RelativeToolTip": "8F\\obj\\Release\\net8.0-windows\\8F_1bq4nz2e_wpftmp.AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T15:10:00.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
               "Title": "script.txt",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Scripts\\script.txt",
               "RelativeDocumentMoniker": "8F\\Scripts\\script.txt",
@@ -504,37 +725,35 @@
               "RelativeToolTip": "8F\\Scripts\\script.txt",
               "ViewState": "AgIAAIwAAAAAAAAAAAAUwJUAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2026-11-19T11:54:55.755Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-19T11:54:55.755Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "EddyShorter_Complete_DB_Script.sql ",
-              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Scripts\\EddyShorter_Complete_DB_Script.sql",
-              "RelativeDocumentMoniker": "8F\\Scripts\\EddyShorter_Complete_DB_Script.sql",
-              "ToolTip": "D:\\New folder\\Eddy\\8F\\Scripts\\EddyShorter_Complete_DB_Script.sql",
-              "RelativeToolTip": "8F\\Scripts\\EddyShorter_Complete_DB_Script.sql",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2026-11-19T11:54:45.118Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Views\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "8F\\Views\\MainWindow.xaml.cs",
-              "ToolTip": "D:\\New folder\\Eddy\\8F\\Views\\MainWindow.xaml.cs",
-              "RelativeToolTip": "8F\\Views\\MainWindow.xaml.cs",
-              "ViewState": "AgIAALQGAAAAAAAAAAArwMIGAAA1AAAAAAAAAA==",
+              "DocumentIndex": 21,
+              "Title": "Frequency.cs",
+              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\Frequency.cs",
+              "RelativeDocumentMoniker": "8F\\Models\\Frequency.cs",
+              "ToolTip": "D:\\New folder\\Eddy\\8F\\Models\\Frequency.cs",
+              "RelativeToolTip": "8F\\Models\\Frequency.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAowBQAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-02T05:22:37.659Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-16T10:58:00.824Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 22,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\New folder\\Eddy\\ConfigurationKeyGenerator\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ConfigurationKeyGenerator\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\New folder\\Eddy\\ConfigurationKeyGenerator\\MainWindow.xaml.cs",
+              "RelativeToolTip": "ConfigurationKeyGenerator\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T12:06:32.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
               "Title": "verify_hash.ps1",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\scratch\\verify_hash.ps1",
               "RelativeDocumentMoniker": "8F\\scratch\\verify_hash.ps1",
@@ -542,12 +761,11 @@
               "RelativeToolTip": "8F\\scratch\\verify_hash.ps1",
               "ViewState": "AgIAAAAAAAAAAAAAAAAUwAkAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-11-19T11:54:43.35Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-19T11:54:43.35Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 26,
               "Title": "script.txt",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\scratch\\HashTest\\bin\\Debug\\net8.0-windows\\Scripts\\script.txt",
               "RelativeDocumentMoniker": "8F\\scratch\\HashTest\\bin\\Debug\\net8.0-windows\\Scripts\\script.txt",
@@ -555,12 +773,11 @@
               "RelativeToolTip": "8F\\scratch\\HashTest\\bin\\Debug\\net8.0-windows\\Scripts\\script.txt",
               "ViewState": "AgIAAIwAAAAAAAAAAAAUwJUAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2026-11-19T11:54:42.151Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-19T11:54:42.151Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 23,
               "Title": "Freq.xaml.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Views\\Freq.xaml.cs",
               "RelativeDocumentMoniker": "8F\\Views\\Freq.xaml.cs",
@@ -568,12 +785,11 @@
               "RelativeToolTip": "8F\\Views\\Freq.xaml.cs",
               "ViewState": "AgIAACgAAAAAAAAAAAAkwDYAAABHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T11:09:06.2Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-16T11:09:06.2Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 27,
               "Title": "8F.dll.config",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\scratch\\HashTest\\bin\\Debug\\net8.0-windows\\8F.dll.config",
               "RelativeDocumentMoniker": "8F\\scratch\\HashTest\\bin\\Debug\\net8.0-windows\\8F.dll.config",
@@ -581,25 +797,11 @@
               "RelativeToolTip": "8F\\scratch\\HashTest\\bin\\Debug\\net8.0-windows\\8F.dll.config",
               "ViewState": "AgIAAG4AAAAAAAAAAAAUwHcAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
-              "WhenOpened": "2026-11-19T11:54:29.537Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-19T11:54:29.537Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "App.config.backup_original",
-              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\App.config.backup_original",
-              "RelativeDocumentMoniker": "8F\\App.config.backup_original",
-              "ToolTip": "D:\\New folder\\Eddy\\8F\\App.config.backup_original",
-              "RelativeToolTip": "8F\\App.config.backup_original",
-              "ViewState": "AgIAAG0AAAAAAAAAAAAUwHYAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-11-19T11:52:46.588Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 30,
               "Title": "ConfigurationImporter.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Config\\ConfigurationImporter.cs",
               "RelativeDocumentMoniker": "8F\\Config\\ConfigurationImporter.cs",
@@ -607,12 +809,11 @@
               "RelativeToolTip": "8F\\Config\\ConfigurationImporter.cs",
               "ViewState": "AgIAAOcAAAAAAAAAAAAEwO8AAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T06:05:18.022Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-03T06:05:18.022Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 32,
               "Title": "GraphData.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\GraphData.cs",
               "RelativeDocumentMoniker": "8F\\Models\\GraphData.cs",
@@ -620,12 +821,11 @@
               "RelativeToolTip": "8F\\Models\\GraphData.cs",
               "ViewState": "AgIAABwAAAAAAAAAAAA+wBQAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T10:58:09.265Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-16T10:58:09.265Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 31,
               "Title": "ChannelData.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\ChannelData.cs",
               "RelativeDocumentMoniker": "8F\\Models\\ChannelData.cs",
@@ -633,12 +833,11 @@
               "RelativeToolTip": "8F\\Models\\ChannelData.cs",
               "ViewState": "AgIAABEAAAAAAAAAAADgvxgAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-14T06:16:36.988Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-14T06:16:36.988Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 29,
               "Title": "InspectionLogRepository.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Repositories\\Implementations\\InspectionLogRepository.cs",
               "RelativeDocumentMoniker": "8F\\Repositories\\Implementations\\InspectionLogRepository.cs",
@@ -646,12 +845,11 @@
               "RelativeToolTip": "8F\\Repositories\\Implementations\\InspectionLogRepository.cs",
               "ViewState": "AgIAAE4DAAAAAAAAAAAEwFYDAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-02T09:16:54.496Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-02T09:16:54.496Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 28,
               "Title": "apply_defects_fix.py",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\scratch\\apply_defects_fix.py",
               "RelativeDocumentMoniker": "8F\\scratch\\apply_defects_fix.py",
@@ -659,12 +857,11 @@
               "RelativeToolTip": "8F\\scratch\\apply_defects_fix.py",
               "ViewState": "AgIAALcAAAAAAAAAAAArwMAAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
-              "WhenOpened": "2026-11-16T04:23:04.615Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-16T04:23:04.615Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 33,
               "Title": "script.txt",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\8F.UiTests\\bin\\Release\\net8.0-windows\\Scripts\\script.txt",
               "RelativeDocumentMoniker": "8F\\8F.UiTests\\bin\\Release\\net8.0-windows\\Scripts\\script.txt",
@@ -672,12 +869,11 @@
               "RelativeToolTip": "8F\\8F.UiTests\\bin\\Release\\net8.0-windows\\Scripts\\script.txt",
               "ViewState": "AgIAAIwAAAAAAAAAAAAUwJUAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2026-11-19T11:52:43.786Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-19T11:52:43.786Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 34,
               "Title": "8F.dll.config",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\8F.UiTests\\bin\\Release\\net8.0-windows\\8F.dll.config",
               "RelativeDocumentMoniker": "8F\\8F.UiTests\\bin\\Release\\net8.0-windows\\8F.dll.config",
@@ -685,12 +881,11 @@
               "RelativeToolTip": "8F\\8F.UiTests\\bin\\Release\\net8.0-windows\\8F.dll.config",
               "ViewState": "AgIAAG4AAAAAAAAAAAAUwHcAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
-              "WhenOpened": "2026-11-19T11:52:42.865Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-19T11:52:42.865Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 35,
               "Title": "script.txt",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\8F.UiTests\\bin\\Debug\\net8.0-windows\\Scripts\\script.txt",
               "RelativeDocumentMoniker": "8F\\8F.UiTests\\bin\\Debug\\net8.0-windows\\Scripts\\script.txt",
@@ -698,25 +893,11 @@
               "RelativeToolTip": "8F\\8F.UiTests\\bin\\Debug\\net8.0-windows\\Scripts\\script.txt",
               "ViewState": "AgIAAIwAAAAAAAAAAAAUwJUAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2026-11-19T11:52:41.775Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-19T11:52:41.775Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "8F.exe.config",
-              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\8F.UiTests\\bin\\Debug\\net8.0-windows\\8F.exe.config",
-              "RelativeDocumentMoniker": "8F\\8F.UiTests\\bin\\Debug\\net8.0-windows\\8F.exe.config",
-              "ToolTip": "D:\\New folder\\Eddy\\8F\\8F.UiTests\\bin\\Debug\\net8.0-windows\\8F.exe.config",
-              "RelativeToolTip": "8F\\8F.UiTests\\bin\\Debug\\net8.0-windows\\8F.exe.config",
-              "ViewState": "AgIAAG4AAAAAAAAAAAAUwHcAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
-              "WhenOpened": "2026-11-19T11:52:40.741Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 36,
               "Title": "8F.dll.config",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\8F.UiTests\\bin\\Debug\\net8.0-windows\\8F.dll.config",
               "RelativeDocumentMoniker": "8F\\8F.UiTests\\bin\\Debug\\net8.0-windows\\8F.dll.config",
@@ -724,12 +905,11 @@
               "RelativeToolTip": "8F\\8F.UiTests\\bin\\Debug\\net8.0-windows\\8F.dll.config",
               "ViewState": "AgIAAHIAAAAAAAAAAAAUwHsAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
-              "WhenOpened": "2026-11-19T11:52:38.29Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-19T11:52:38.29Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 37,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\EddyFaster\\Views\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "EddyFaster\\Views\\MainWindow.xaml.cs",
@@ -737,12 +917,11 @@
               "RelativeToolTip": "EddyFaster\\Views\\MainWindow.xaml.cs",
               "ViewState": "AgIAAMUHAAAAAAAAAAAEwM0HAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-19T11:52:18.166Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-19T11:52:18.166Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 42,
               "Title": "Classes.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\Eddy\\ViewModels\\Classes.cs",
               "RelativeDocumentMoniker": "Eddy\\ViewModels\\Classes.cs",
@@ -750,12 +929,11 @@
               "RelativeToolTip": "Eddy\\ViewModels\\Classes.cs",
               "ViewState": "AgIAAAQDAAAAAAAAAAAEwAwDAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T07:42:45.222Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-05T07:42:45.222Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 41,
               "Title": "Attenuation.xaml.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\Eddy\\Views\\Attenuation.xaml.cs",
               "RelativeDocumentMoniker": "Eddy\\Views\\Attenuation.xaml.cs",
@@ -763,12 +941,11 @@
               "RelativeToolTip": "Eddy\\Views\\Attenuation.xaml.cs",
               "ViewState": "AgIAAGAAAAAAAAAAAAAmwGgAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T12:20:26.528Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-03T12:20:26.528Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 40,
               "Title": "FrequencySetting.xaml.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\Eddy\\Views\\FrequencySetting.xaml.cs",
               "RelativeDocumentMoniker": "Eddy\\Views\\FrequencySetting.xaml.cs",
@@ -776,12 +953,11 @@
               "RelativeToolTip": "Eddy\\Views\\FrequencySetting.xaml.cs",
               "ViewState": "AgIAAOEAAAAAAAAAAAAmwOkAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T09:37:02.829Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-03T09:37:02.829Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 39,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\Eddy\\Views\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "Eddy\\Views\\MainWindow.xaml.cs",
@@ -789,25 +965,11 @@
               "RelativeToolTip": "Eddy\\Views\\MainWindow.xaml.cs",
               "ViewState": "AgIAAEQBAAAAAAAAAAAEwEwBAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-29T04:05:51.693Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-29T04:05:51.693Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "MenuItemViewModel.cs",
-              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\ViewModels\\MenuItemViewModel.cs",
-              "RelativeDocumentMoniker": "8F\\ViewModels\\MenuItemViewModel.cs",
-              "ToolTip": "D:\\New folder\\Eddy\\8F\\ViewModels\\MenuItemViewModel.cs",
-              "RelativeToolTip": "8F\\ViewModels\\MenuItemViewModel.cs",
-              "ViewState": "AgIAAM8AAAAAAAAAAAAEwMgAAABaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-02T09:17:07.781Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 38,
               "Title": "MainWindow_APS.xaml.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\Eddy\\Views\\MainWindow_APS.xaml.cs",
               "RelativeDocumentMoniker": "Eddy\\Views\\MainWindow_APS.xaml.cs",
@@ -815,25 +977,11 @@
               "RelativeToolTip": "Eddy\\Views\\MainWindow_APS.xaml.cs",
               "ViewState": "AgIAACoBAAAAAAAAAAAEwDIBAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-29T07:33:36.18Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-29T07:33:36.18Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "DeviceCommunicationService.cs",
-              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Services\\Implementations\\DeviceCommunicationService.cs",
-              "RelativeDocumentMoniker": "8F\\Services\\Implementations\\DeviceCommunicationService.cs",
-              "ToolTip": "D:\\New folder\\Eddy\\8F\\Services\\Implementations\\DeviceCommunicationService.cs",
-              "RelativeToolTip": "8F\\Services\\Implementations\\DeviceCommunicationService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-02T07:14:20.202Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 43,
               "Title": "patch_menu_vm.py",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\scratch\\patch_menu_vm.py",
               "RelativeDocumentMoniker": "8F\\scratch\\patch_menu_vm.py",
@@ -841,25 +989,11 @@
               "RelativeToolTip": "8F\\scratch\\patch_menu_vm.py",
               "ViewState": "AgIAAGMAAAAAAAAAAAAUwGwAAABaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
-              "WhenOpened": "2026-11-19T11:48:40.711Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-19T11:48:40.711Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "SystemSettings.cs",
-              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\SystemSettings.cs",
-              "RelativeDocumentMoniker": "8F\\Models\\SystemSettings.cs",
-              "ToolTip": "D:\\New folder\\Eddy\\8F\\Models\\SystemSettings.cs",
-              "RelativeToolTip": "8F\\Models\\SystemSettings.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-19T11:19:15.734Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 47,
               "Title": "PartTypeData.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\PartTypeData.cs",
               "RelativeDocumentMoniker": "8F\\Models\\PartTypeData.cs",
@@ -867,12 +1001,11 @@
               "RelativeToolTip": "8F\\Models\\PartTypeData.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T10:58:45.483Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-16T10:58:45.483Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 48,
               "Title": "PartMaster.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\PartMaster.cs",
               "RelativeDocumentMoniker": "8F\\Models\\PartMaster.cs",
@@ -880,12 +1013,11 @@
               "RelativeToolTip": "8F\\Models\\PartMaster.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T10:58:44.386Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-16T10:58:44.386Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 49,
               "Title": "PartFamily.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\PartFamily.cs",
               "RelativeDocumentMoniker": "8F\\Models\\PartFamily.cs",
@@ -893,12 +1025,11 @@
               "RelativeToolTip": "8F\\Models\\PartFamily.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T10:58:38.184Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-16T10:58:38.184Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 50,
               "Title": "PartConfiguration.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\PartConfiguration.cs",
               "RelativeDocumentMoniker": "8F\\Models\\PartConfiguration.cs",
@@ -906,12 +1037,11 @@
               "RelativeToolTip": "8F\\Models\\PartConfiguration.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T10:58:36.636Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-16T10:58:36.636Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 51,
               "Title": "Part.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\Part.cs",
               "RelativeDocumentMoniker": "8F\\Models\\Part.cs",
@@ -919,12 +1049,11 @@
               "RelativeToolTip": "8F\\Models\\Part.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T10:58:35.746Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-16T10:58:35.746Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 46,
               "Title": "Response.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\Response.cs",
               "RelativeDocumentMoniker": "8F\\Models\\Response.cs",
@@ -932,12 +1061,11 @@
               "RelativeToolTip": "8F\\Models\\Response.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T10:58:46.286Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-16T10:58:46.286Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 45,
               "Title": "SetSerialNumber.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\SetSerialNumber.cs",
               "RelativeDocumentMoniker": "8F\\Models\\SetSerialNumber.cs",
@@ -945,12 +1073,11 @@
               "RelativeToolTip": "8F\\Models\\SetSerialNumber.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T10:58:47.446Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-16T10:58:47.446Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 44,
               "Title": "Status.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\Status.cs",
               "RelativeDocumentMoniker": "8F\\Models\\Status.cs",
@@ -958,12 +1085,11 @@
               "RelativeToolTip": "8F\\Models\\Status.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T10:58:48.266Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-16T10:58:48.266Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 52,
               "Title": "GetSerialNumber.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\GetSerialNumber.cs",
               "RelativeDocumentMoniker": "8F\\Models\\GetSerialNumber.cs",
@@ -971,12 +1097,11 @@
               "RelativeToolTip": "8F\\Models\\GetSerialNumber.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T10:58:07.966Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-16T10:58:07.966Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 53,
               "Title": "FrequencyWrite.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\FrequencyWrite.cs",
               "RelativeDocumentMoniker": "8F\\Models\\FrequencyWrite.cs",
@@ -984,12 +1109,11 @@
               "RelativeToolTip": "8F\\Models\\FrequencyWrite.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T10:58:04.91Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-16T10:58:04.91Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 54,
               "Title": "FrequencyCount.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\FrequencyCount.cs",
               "RelativeDocumentMoniker": "8F\\Models\\FrequencyCount.cs",
@@ -997,12 +1121,11 @@
               "RelativeToolTip": "8F\\Models\\FrequencyCount.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-19T11:16:55.117Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-19T11:16:55.117Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 55,
               "Title": "Frequ.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\Frequ.cs",
               "RelativeDocumentMoniker": "8F\\Models\\Frequ.cs",
@@ -1010,12 +1133,11 @@
               "RelativeToolTip": "8F\\Models\\Frequ.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T10:57:58.166Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-16T10:57:58.166Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 56,
               "Title": "FreqResult.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\FreqResult.cs",
               "RelativeDocumentMoniker": "8F\\Models\\FreqResult.cs",
@@ -1023,12 +1145,11 @@
               "RelativeToolTip": "8F\\Models\\FreqResult.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T10:57:59.255Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-16T10:57:59.255Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 57,
               "Title": "Ellips.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\Ellips.cs",
               "RelativeDocumentMoniker": "8F\\Models\\Ellips.cs",
@@ -1036,12 +1157,11 @@
               "RelativeToolTip": "8F\\Models\\Ellips.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T10:57:49.836Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-16T10:57:49.836Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 58,
               "Title": "ElliplseWrite.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\ElliplseWrite.cs",
               "RelativeDocumentMoniker": "8F\\Models\\ElliplseWrite.cs",
@@ -1049,12 +1169,11 @@
               "RelativeToolTip": "8F\\Models\\ElliplseWrite.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T10:57:47.011Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-16T10:57:47.011Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 59,
               "Title": "Elliplse.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\Elliplse.cs",
               "RelativeDocumentMoniker": "8F\\Models\\Elliplse.cs",
@@ -1062,25 +1181,11 @@
               "RelativeToolTip": "8F\\Models\\Elliplse.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T10:57:42.307Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-16T10:57:42.307Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
-              "Title": "CurrentProfileState.cs",
-              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\CurrentProfileState.cs",
-              "RelativeDocumentMoniker": "8F\\Models\\CurrentProfileState.cs",
-              "ToolTip": "D:\\New folder\\Eddy\\8F\\Models\\CurrentProfileState.cs",
-              "RelativeToolTip": "8F\\Models\\CurrentProfileState.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-19T11:16:14.66Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 60,
               "Title": "Counter.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\Counter.cs",
               "RelativeDocumentMoniker": "8F\\Models\\Counter.cs",
@@ -1088,38 +1193,11 @@
               "RelativeToolTip": "8F\\Models\\Counter.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T10:57:32.024Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-16T10:57:32.024Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
-              "Title": "Frequency.cs",
-              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\Frequency.cs",
-              "RelativeDocumentMoniker": "8F\\Models\\Frequency.cs",
-              "ToolTip": "D:\\New folder\\Eddy\\8F\\Models\\Frequency.cs",
-              "RelativeToolTip": "8F\\Models\\Frequency.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T10:58:00.824Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 50,
-              "Title": "ConfigChangeLogEntry.cs",
-              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\ConfigChangeLogEntry.cs",
-              "RelativeDocumentMoniker": "8F\\Models\\ConfigChangeLogEntry.cs",
-              "ToolTip": "D:\\New folder\\Eddy\\8F\\Models\\ConfigChangeLogEntry.cs",
-              "RelativeToolTip": "8F\\Models\\ConfigChangeLogEntry.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-19T11:13:51.773Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 61,
               "Title": "BatchDetail.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\BatchDetail.cs",
               "RelativeDocumentMoniker": "8F\\Models\\BatchDetail.cs",
@@ -1127,12 +1205,11 @@
               "RelativeToolTip": "8F\\Models\\BatchDetail.cs",
               "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T10:57:24.195Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-16T10:57:24.195Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 52,
+              "DocumentIndex": 62,
               "Title": "BalanceTest.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\BalanceTest.cs",
               "RelativeDocumentMoniker": "8F\\Models\\BalanceTest.cs",
@@ -1140,12 +1217,11 @@
               "RelativeToolTip": "8F\\Models\\BalanceTest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T10:57:21.29Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-16T10:57:21.29Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 53,
+              "DocumentIndex": 63,
               "Title": "AutoEllipseTest.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\AutoEllipseTest.cs",
               "RelativeDocumentMoniker": "8F\\Models\\AutoEllipseTest.cs",
@@ -1153,12 +1229,11 @@
               "RelativeToolTip": "8F\\Models\\AutoEllipseTest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T10:57:15.92Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-16T10:57:15.92Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
+              "DocumentIndex": 64,
               "Title": "AutoEllipseResultRecord.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\AutoEllipseResultRecord.cs",
               "RelativeDocumentMoniker": "8F\\Models\\AutoEllipseResultRecord.cs",
@@ -1166,50 +1241,11 @@
               "RelativeToolTip": "8F\\Models\\AutoEllipseResultRecord.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T10:57:07.193Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-16T10:57:07.193Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
-              "Title": "ChannelIndexHelper.cs",
-              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Services\\ChannelIndexHelper.cs",
-              "RelativeDocumentMoniker": "8F\\Services\\ChannelIndexHelper.cs",
-              "ToolTip": "D:\\New folder\\Eddy\\8F\\Services\\ChannelIndexHelper.cs",
-              "RelativeToolTip": "8F\\Services\\ChannelIndexHelper.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-19T10:52:32.694Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 56,
-              "Title": "App.config",
-              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\App.config",
-              "RelativeDocumentMoniker": "8F\\App.config",
-              "ToolTip": "D:\\New folder\\Eddy\\8F\\App.config",
-              "RelativeToolTip": "8F\\App.config",
-              "ViewState": "AgIAACoAAAAAAAAAAAAAwFAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
-              "WhenOpened": "2026-10-31T06:35:37.949Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 58,
-              "Title": "SerialPortManager.cs",
-              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Services\\Implementations\\SerialPortManager.cs",
-              "RelativeDocumentMoniker": "8F\\Services\\Implementations\\SerialPortManager.cs",
-              "ToolTip": "D:\\New folder\\Eddy\\8F\\Services\\Implementations\\SerialPortManager.cs",
-              "RelativeToolTip": "8F\\Services\\Implementations\\SerialPortManager.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-31T07:14:35.213Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 57,
+              "DocumentIndex": 65,
               "Title": "FreqViewModel.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\ViewModels\\FreqViewModel.cs",
               "RelativeDocumentMoniker": "8F\\ViewModels\\FreqViewModel.cs",
@@ -1221,7 +1257,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 59,
+              "DocumentIndex": 66,
               "Title": "OperatorMasterViewModel.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\ViewModels\\OperatorMasterViewModel.cs",
               "RelativeDocumentMoniker": "8F\\ViewModels\\OperatorMasterViewModel.cs",
@@ -1233,7 +1269,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 62,
+              "DocumentIndex": 68,
               "Title": "LogsAllViewModel.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\ViewModels\\LogsAllViewModel.cs",
               "RelativeDocumentMoniker": "8F\\ViewModels\\LogsAllViewModel.cs",
@@ -1245,19 +1281,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 60,
-              "Title": "ModbusSlaveService.cs",
-              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Services\\Implementations\\ModbusSlaveService.cs",
-              "RelativeDocumentMoniker": "8F\\Services\\Implementations\\ModbusSlaveService.cs",
-              "ToolTip": "D:\\New folder\\Eddy\\8F\\Services\\Implementations\\ModbusSlaveService.cs",
-              "RelativeToolTip": "8F\\Services\\Implementations\\ModbusSlaveService.cs",
-              "ViewState": "AgIAAHMBAAAAAAAAAAAQwGQBAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-02T04:12:24.298Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 61,
+              "DocumentIndex": 67,
               "Title": "BaseViewModel.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\ViewModels\\BaseViewModel.cs",
               "RelativeDocumentMoniker": "8F\\ViewModels\\BaseViewModel.cs",
@@ -1269,7 +1293,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 63,
+              "DocumentIndex": 69,
               "Title": "AssemblyInfo.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\AssemblyInfo.cs",
               "RelativeDocumentMoniker": "8F\\AssemblyInfo.cs",
@@ -1281,19 +1305,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 64,
-              "Title": "GlobalUsings.cs",
-              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\GlobalUsings.cs",
-              "RelativeDocumentMoniker": "8F\\GlobalUsings.cs",
-              "ToolTip": "D:\\New folder\\Eddy\\8F\\GlobalUsings.cs",
-              "RelativeToolTip": "8F\\GlobalUsings.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T11:17:09.76Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 69,
+              "DocumentIndex": 72,
               "Title": "AutoEllipse.xaml.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Views\\AutoEllipse.xaml.cs",
               "RelativeDocumentMoniker": "8F\\Views\\AutoEllipse.xaml.cs",
@@ -1305,19 +1317,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 66,
-              "Title": "HashTest.AssemblyInfo.cs",
-              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\scratch\\HashTest\\obj\\Debug\\net8.0-windows\\HashTest.AssemblyInfo.cs",
-              "RelativeDocumentMoniker": "8F\\scratch\\HashTest\\obj\\Debug\\net8.0-windows\\HashTest.AssemblyInfo.cs",
-              "ToolTip": "D:\\New folder\\Eddy\\8F\\scratch\\HashTest\\obj\\Debug\\net8.0-windows\\HashTest.AssemblyInfo.cs",
-              "RelativeToolTip": "8F\\scratch\\HashTest\\obj\\Debug\\net8.0-windows\\HashTest.AssemblyInfo.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAtwBIAAAALAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T11:11:03.186Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 67,
+              "DocumentIndex": 70,
               "Title": "ExportProfilePickerWindow.xaml.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Views\\ExportProfilePickerWindow.xaml.cs",
               "RelativeDocumentMoniker": "8F\\Views\\ExportProfilePickerWindow.xaml.cs",
@@ -1329,7 +1329,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 70,
+              "DocumentIndex": 73,
               "Title": "ChannelRemappingWindow.xaml.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Views\\ChannelRemappingWindow.xaml.cs",
               "RelativeDocumentMoniker": "8F\\Views\\ChannelRemappingWindow.xaml.cs",
@@ -1341,19 +1341,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 65,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\scratch\\HashTest\\Program.cs",
-              "RelativeDocumentMoniker": "8F\\scratch\\HashTest\\Program.cs",
-              "ToolTip": "D:\\New folder\\Eddy\\8F\\scratch\\HashTest\\Program.cs",
-              "RelativeToolTip": "8F\\scratch\\HashTest\\Program.cs",
-              "ViewState": "AgIAAKYAAAAAAAAAAAAQwDgAAABsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T05:32:33.292Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 68,
+              "DocumentIndex": 71,
               "Title": "CircleSetting.xaml.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Views\\CircleSetting.xaml.cs",
               "RelativeDocumentMoniker": "8F\\Views\\CircleSetting.xaml.cs",
@@ -1365,7 +1353,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 72,
+              "DocumentIndex": 75,
               "Title": "CircleSettingViewModel.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\ViewModels\\CircleSettingViewModel.cs",
               "RelativeDocumentMoniker": "8F\\ViewModels\\CircleSettingViewModel.cs",
@@ -1377,7 +1365,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 71,
+              "DocumentIndex": 74,
               "Title": "LogsViewModel.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\ViewModels\\LogsViewModel.cs",
               "RelativeDocumentMoniker": "8F\\ViewModels\\LogsViewModel.cs",
@@ -1389,7 +1377,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 75,
+              "DocumentIndex": 78,
               "Title": "ILicensingService.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Services\\Interfaces\\ILicensingService.cs",
               "RelativeDocumentMoniker": "8F\\Services\\Interfaces\\ILicensingService.cs",
@@ -1401,7 +1389,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 73,
+              "DocumentIndex": 76,
               "Title": "AutoEllipseViewModel.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\ViewModels\\AutoEllipseViewModel.cs",
               "RelativeDocumentMoniker": "8F\\ViewModels\\AutoEllipseViewModel.cs",
@@ -1413,7 +1401,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 76,
+              "DocumentIndex": 79,
               "Title": "TcpClientWithEvents.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Services\\Implementations\\TcpClientWithEvents.cs",
               "RelativeDocumentMoniker": "8F\\Services\\Implementations\\TcpClientWithEvents.cs",
@@ -1425,19 +1413,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 78,
-              "Title": "BarcodeScanner.cs",
-              "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Services\\Implementations\\BarcodeScanner.cs",
-              "RelativeDocumentMoniker": "8F\\Services\\Implementations\\BarcodeScanner.cs",
-              "ToolTip": "D:\\New folder\\Eddy\\8F\\Services\\Implementations\\BarcodeScanner.cs",
-              "RelativeToolTip": "8F\\Services\\Implementations\\BarcodeScanner.cs",
-              "ViewState": "AgIAAEsAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T11:01:50.775Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 74,
+              "DocumentIndex": 77,
               "Title": "IModbusSlaveService.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Services\\Interfaces\\IModbusSlaveService.cs",
               "RelativeDocumentMoniker": "8F\\Services\\Interfaces\\IModbusSlaveService.cs",
@@ -1449,7 +1425,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 77,
+              "DocumentIndex": 80,
               "Title": "LicensingService.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Services\\Implementations\\LicensingService.cs",
               "RelativeDocumentMoniker": "8F\\Services\\Implementations\\LicensingService.cs",
@@ -1461,7 +1437,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 79,
+              "DocumentIndex": 81,
               "Title": "IInspectionLogRepository.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Repositories\\Interfaces\\IInspectionLogRepository.cs",
               "RelativeDocumentMoniker": "8F\\Repositories\\Interfaces\\IInspectionLogRepository.cs",
@@ -1473,7 +1449,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 80,
+              "DocumentIndex": 82,
               "Title": "IConfigProfileRepository.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Repositories\\Interfaces\\IConfigProfileRepository.cs",
               "RelativeDocumentMoniker": "8F\\Repositories\\Interfaces\\IConfigProfileRepository.cs",
@@ -1485,7 +1461,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 81,
+              "DocumentIndex": 83,
               "Title": "IAutoEllipseRepository.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Repositories\\Interfaces\\IAutoEllipseRepository.cs",
               "RelativeDocumentMoniker": "8F\\Repositories\\Interfaces\\IAutoEllipseRepository.cs",
@@ -1497,7 +1473,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 82,
+              "DocumentIndex": 84,
               "Title": "OuterElliplse.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\OuterElliplse.cs",
               "RelativeDocumentMoniker": "8F\\Models\\OuterElliplse.cs",
@@ -1509,7 +1485,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 83,
+              "DocumentIndex": 85,
               "Title": "Operator.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\Operator.cs",
               "RelativeDocumentMoniker": "8F\\Models\\Operator.cs",
@@ -1521,7 +1497,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 84,
+              "DocumentIndex": 86,
               "Title": "Mode.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\Mode.cs",
               "RelativeDocumentMoniker": "8F\\Models\\Mode.cs",
@@ -1533,7 +1509,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 85,
+              "DocumentIndex": 87,
               "Title": "LogData1.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\LogData1.cs",
               "RelativeDocumentMoniker": "8F\\Models\\LogData1.cs",
@@ -1545,7 +1521,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 86,
+              "DocumentIndex": 88,
               "Title": "LogData.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\LogData.cs",
               "RelativeDocumentMoniker": "8F\\Models\\LogData.cs",
@@ -1557,7 +1533,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 87,
+              "DocumentIndex": 89,
               "Title": "InspectionLog.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\InspectionLog.cs",
               "RelativeDocumentMoniker": "8F\\Models\\InspectionLog.cs",
@@ -1569,7 +1545,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 88,
+              "DocumentIndex": 90,
               "Title": "EllipsDTO.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Models\\EllipsDTO.cs",
               "RelativeDocumentMoniker": "8F\\Models\\EllipsDTO.cs",
@@ -1581,7 +1557,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 90,
+              "DocumentIndex": 92,
               "Title": "EllipseFitter.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Helpers\\EllipseFitter.cs",
               "RelativeDocumentMoniker": "8F\\Helpers\\EllipseFitter.cs",
@@ -1593,7 +1569,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 89,
+              "DocumentIndex": 91,
               "Title": "MyColor.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Helpers\\MyColor.cs",
               "RelativeDocumentMoniker": "8F\\Helpers\\MyColor.cs",
@@ -1605,7 +1581,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 91,
+              "DocumentIndex": 93,
               "Title": "SaveProfileDialog.xaml.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Views\\SaveProfileDialog.xaml.cs",
               "RelativeDocumentMoniker": "8F\\Views\\SaveProfileDialog.xaml.cs",
@@ -1617,7 +1593,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 93,
+              "DocumentIndex": 95,
               "Title": "ChannelRemappingWindow.xaml",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Views\\ChannelRemappingWindow.xaml",
               "RelativeDocumentMoniker": "8F\\Views\\ChannelRemappingWindow.xaml",
@@ -1628,7 +1604,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 92,
+              "DocumentIndex": 94,
               "Title": ".NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\obj\\Release\\net8.0-windows\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
               "RelativeDocumentMoniker": "8F\\obj\\Release\\net8.0-windows\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
@@ -1636,12 +1612,11 @@
               "RelativeToolTip": "8F\\obj\\Release\\net8.0-windows\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T05:32:22.466Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-05T05:32:22.466Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 98,
+              "DocumentIndex": 100,
               "Title": "App.config",
               "DocumentMoniker": "D:\\New folder\\Eddy\\Eddy\\App.config",
               "RelativeDocumentMoniker": "Eddy\\App.config",
@@ -1653,7 +1628,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 95,
+              "DocumentIndex": 97,
               "Title": "Logs.xaml.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\Eddy\\Views\\Logs.xaml.cs",
               "RelativeDocumentMoniker": "Eddy\\Views\\Logs.xaml.cs",
@@ -1665,7 +1640,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 94,
+              "DocumentIndex": 96,
               "Title": "PartConfig.xaml.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Views\\PartConfig.xaml.cs",
               "RelativeDocumentMoniker": "8F\\Views\\PartConfig.xaml.cs",
@@ -1677,7 +1652,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 97,
+              "DocumentIndex": 99,
               "Title": "Logs.xaml",
               "DocumentMoniker": "D:\\New folder\\Eddy\\Eddy\\Views\\Logs.xaml",
               "RelativeDocumentMoniker": "Eddy\\Views\\Logs.xaml",
@@ -1688,7 +1663,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 96,
+              "DocumentIndex": 98,
               "Title": "PartConfig.xaml.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\Eddy\\Views\\PartConfig.xaml.cs",
               "RelativeDocumentMoniker": "Eddy\\Views\\PartConfig.xaml.cs",
@@ -1700,7 +1675,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 99,
+              "DocumentIndex": 101,
               "Title": "FrequencySetting_APS.xaml.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\Eddy\\Views\\FrequencySetting_APS.xaml.cs",
               "RelativeDocumentMoniker": "Eddy\\Views\\FrequencySetting_APS.xaml.cs",
@@ -1712,7 +1687,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 108,
+              "DocumentIndex": 110,
               "Title": "PartConfig.xaml",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\Views\\PartConfig.xaml",
               "RelativeDocumentMoniker": "8F\\Views\\PartConfig.xaml",
@@ -1723,7 +1698,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 104,
+              "DocumentIndex": 106,
               "Title": "PartConfig.xaml",
               "DocumentMoniker": "D:\\New folder\\Eddy\\Eddy\\Views\\PartConfig.xaml",
               "RelativeDocumentMoniker": "Eddy\\Views\\PartConfig.xaml",
@@ -1734,7 +1709,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 100,
+              "DocumentIndex": 102,
               "Title": "8F_b3bc5xu3_wpftmp.AssemblyInfo.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\8F\\obj\\Release\\net8.0-windows\\8F_b3bc5xu3_wpftmp.AssemblyInfo.cs",
               "RelativeDocumentMoniker": "8F\\obj\\Release\\net8.0-windows\\8F_b3bc5xu3_wpftmp.AssemblyInfo.cs",
@@ -1746,7 +1721,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 103,
+              "DocumentIndex": 105,
               "Title": "Logs.xaml",
               "DocumentMoniker": "D:\\New folder\\Eddy\\EddyFaster\\Views\\Logs.xaml",
               "RelativeDocumentMoniker": "EddyFaster\\Views\\Logs.xaml",
@@ -1757,7 +1732,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 102,
+              "DocumentIndex": 104,
               "Title": "Logs.xaml.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\EddyFaster\\Views\\Logs.xaml.cs",
               "RelativeDocumentMoniker": "EddyFaster\\Views\\Logs.xaml.cs",
@@ -1769,7 +1744,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 101,
+              "DocumentIndex": 103,
               "Title": "LogsAll.xaml",
               "DocumentMoniker": "D:\\New folder\\Eddy\\EddyFaster\\Views\\LogsAll.xaml",
               "RelativeDocumentMoniker": "EddyFaster\\Views\\LogsAll.xaml",
@@ -1780,7 +1755,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 105,
+              "DocumentIndex": 107,
               "Title": "DeviceCOM.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\Eddy\\Hardware\\DeviceCOM.cs",
               "RelativeDocumentMoniker": "Eddy\\Hardware\\DeviceCOM.cs",
@@ -1792,7 +1767,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 106,
+              "DocumentIndex": 108,
               "Title": "FixedInterval.cs",
               "DocumentMoniker": "D:\\New folder\\Eddy\\Eddy\\UI\\FixedInterval.cs",
               "RelativeDocumentMoniker": "Eddy\\UI\\FixedInterval.cs",
@@ -1804,7 +1779,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 107,
+              "DocumentIndex": 109,
               "Title": "Window.cs",
               "DocumentMoniker": "C:\\Users\\atm00\\AppData\\Local\\Temp\\.vsdbgsrc\\afe5bcc3949c6087f0b610c48cc880bd54dddec81502c36287c54d1335956446\\Window.cs",
               "ToolTip": "C:\\Users\\atm00\\AppData\\Local\\Temp\\.vsdbgsrc\\afe5bcc3949c6087f0b610c48cc880bd54dddec81502c36287c54d1335956446\\Window.cs",

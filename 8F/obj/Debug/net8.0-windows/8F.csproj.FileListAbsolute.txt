@@ -1,290 +1,132 @@
-D:\Compac\8F\8F\obj\Debug\net8.0-windows\MainWindow.g.cs
-D:\Compac\8F\8F\obj\Debug\net8.0-windows\App.g.cs
-D:\Compac\8F\8F\obj\Debug\net8.0-windows\8F_MarkupCompile.cache
-D:\Compac\8F\8F\obj\Debug\net8.0-windows\8F_MarkupCompile.lref
-D:\Compac\8F\8F\bin\Debug\net8.0-windows\8F.exe
-D:\Compac\8F\8F\bin\Debug\net8.0-windows\8F.deps.json
-D:\Compac\8F\8F\bin\Debug\net8.0-windows\8F.runtimeconfig.json
-D:\Compac\8F\8F\bin\Debug\net8.0-windows\8F.dll
-D:\Compac\8F\8F\bin\Debug\net8.0-windows\8F.pdb
-D:\Compac\8F\8F\obj\Debug\net8.0-windows\MainWindow.baml
-D:\Compac\8F\8F\obj\Debug\net8.0-windows\8F.g.resources
-D:\Compac\8F\8F\obj\Debug\net8.0-windows\8F.GeneratedMSBuildEditorConfig.editorconfig
-D:\Compac\8F\8F\obj\Debug\net8.0-windows\8F.AssemblyInfoInputs.cache
-D:\Compac\8F\8F\obj\Debug\net8.0-windows\8F.AssemblyInfo.cs
-D:\Compac\8F\8F\obj\Debug\net8.0-windows\8F.csproj.CoreCompileInputs.cache
-D:\Compac\8F\8F\obj\Debug\net8.0-windows\8F.dll
-D:\Compac\8F\8F\obj\Debug\net8.0-windows\refint\8F.dll
-D:\Compac\8F\8F\obj\Debug\net8.0-windows\8F.pdb
-D:\Compac\8F\8F\obj\Debug\net8.0-windows\8F.genruntimeconfig.cache
-D:\Compac\8F\8F\obj\Debug\net8.0-windows\ref\8F.dll
-D:\Git\8F\8F\bin\Debug\net8.0-windows\8F.exe
-D:\Git\8F\8F\bin\Debug\net8.0-windows\8F.deps.json
-D:\Git\8F\8F\bin\Debug\net8.0-windows\8F.runtimeconfig.json
-D:\Git\8F\8F\bin\Debug\net8.0-windows\8F.dll
-D:\Git\8F\8F\bin\Debug\net8.0-windows\8F.pdb
-D:\Git\8F\8F\obj\Debug\net8.0-windows\MainWindow.g.cs
-D:\Git\8F\8F\obj\Debug\net8.0-windows\App.g.cs
-D:\Git\8F\8F\obj\Debug\net8.0-windows\8F_MarkupCompile.cache
-D:\Git\8F\8F\obj\Debug\net8.0-windows\8F_MarkupCompile.lref
-D:\Git\8F\8F\obj\Debug\net8.0-windows\MainWindow.baml
-D:\Git\8F\8F\obj\Debug\net8.0-windows\8F.g.resources
-D:\Git\8F\8F\obj\Debug\net8.0-windows\8F.GeneratedMSBuildEditorConfig.editorconfig
-D:\Git\8F\8F\obj\Debug\net8.0-windows\8F.AssemblyInfoInputs.cache
-D:\Git\8F\8F\obj\Debug\net8.0-windows\8F.AssemblyInfo.cs
-D:\Git\8F\8F\obj\Debug\net8.0-windows\8F.csproj.CoreCompileInputs.cache
-D:\Git\8F\8F\obj\Debug\net8.0-windows\8F.dll
-D:\Git\8F\8F\obj\Debug\net8.0-windows\refint\8F.dll
-D:\Git\8F\8F\obj\Debug\net8.0-windows\8F.pdb
-D:\Git\8F\8F\obj\Debug\net8.0-windows\8F.genruntimeconfig.cache
-D:\Git\8F\8F\obj\Debug\net8.0-windows\ref\8F.dll
-D:\Git\8F\8F\bin\Debug\net8.0-windows\System.IO.Ports.dll
-D:\Git\8F\8F\bin\Debug\net8.0-windows\runtimes\linux-arm\native\libSystem.IO.Ports.Native.so
-D:\Git\8F\8F\bin\Debug\net8.0-windows\runtimes\linux-arm64\native\libSystem.IO.Ports.Native.so
-D:\Git\8F\8F\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libSystem.IO.Ports.Native.so
-D:\Git\8F\8F\bin\Debug\net8.0-windows\runtimes\osx-arm64\native\libSystem.IO.Ports.Native.dylib
-D:\Git\8F\8F\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libSystem.IO.Ports.Native.dylib
-D:\Git\8F\8F\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.IO.Ports.dll
-D:\Git\8F\8F\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.IO.Ports.dll
-D:\Git\8F\8F\obj\Debug\net8.0-windows\8F.csproj.AssemblyReference.cache
-D:\Git\8F\8F\obj\Debug\net8.0-windows\8F.sourcelink.json
-D:\Git\8F\8F\obj\Debug\net8.0-windows\8F.csproj.Up2Date
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\Assets\Magkraft.jpg
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\PartTypeData.json
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\8F.exe
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\Scripts\script.txt
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\8F.dll.config
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\8F.deps.json
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\8F.runtimeconfig.json
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\8F.dll
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\8F.pdb
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\Npgsql.dll
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\QuestPDF.dll
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\System.IO.Ports.dll
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-Black.ttf
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-BlackItalic.ttf
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-Bold.ttf
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-BoldItalic.ttf
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-ExtraBold.ttf
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-ExtraBoldItalic.ttf
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-ExtraLight.ttf
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-ExtraLightItalic.ttf
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-Italic.ttf
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-Light.ttf
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-LightItalic.ttf
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-Medium.ttf
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-MediumItalic.ttf
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-Regular.ttf
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-SemiBold.ttf
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-SemiBoldItalic.ttf
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-Thin.ttf
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-ThinItalic.ttf
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\OFL.txt
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\linux-arm64\native\libQuestPdfSkia.so
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libQuestPdfSkia.so
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\osx-arm64\native\libQuestPdfSkia.dylib
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libQuestPdfSkia.dylib
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\win-x64\native\QuestPdfSkia.dll
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\linux-arm\native\libSystem.IO.Ports.Native.so
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\linux-arm64\native\libSystem.IO.Ports.Native.so
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libSystem.IO.Ports.Native.so
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\osx-arm64\native\libSystem.IO.Ports.Native.dylib
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libSystem.IO.Ports.Native.dylib
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.IO.Ports.dll
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.IO.Ports.dll
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\8F.csproj.AssemblyReference.cache
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\OperatorMaster.baml
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\PartConfigReNew.baml
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\PartFamilyMaster.baml
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\CircleSetting.g.cs
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\Freq.g.cs
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\Logs.g.cs
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\LogsAll.g.cs
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\MainWindow.g.cs
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\OperatorMaster.g.cs
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\PartConfig.g.cs
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\PartConfigReNew.g.cs
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\PartFamilyMaster.g.cs
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\RenewBatchWiseLog.g.cs
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\Report.g.cs
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\TestWindow.g.cs
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\App.g.cs
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\8F_Content.g.cs
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\8F_MarkupCompile.cache
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\8F_MarkupCompile.lref
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\CircleSetting.baml
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\Freq.baml
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\Logs.baml
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\LogsAll.baml
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\MainWindow.baml
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\PartConfig.baml
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\RenewBatchWiseLog.baml
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\Report.baml
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\TestWindow.baml
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\8F.g.resources
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\8F.GeneratedMSBuildEditorConfig.editorconfig
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\8F.AssemblyInfoInputs.cache
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\8F.AssemblyInfo.cs
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\8F.csproj.CoreCompileInputs.cache
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\8F.sourcelink.json
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\8F.csproj.Up2Date
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\8F.dll
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\refint\8F.dll
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\8F.pdb
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\8F.genruntimeconfig.cache
-D:\jaspreet\Eddy\8F\obj\Debug\net8.0-windows\ref\8F.dll
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.Aero.dll
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.Metro.dll
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.dll
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\Xceed.Wpf.Toolkit.dll
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\de\Xceed.Wpf.AvalonDock.resources.dll
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\es\Xceed.Wpf.AvalonDock.resources.dll
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\fr\Xceed.Wpf.AvalonDock.resources.dll
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\hu\Xceed.Wpf.AvalonDock.resources.dll
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\it\Xceed.Wpf.AvalonDock.resources.dll
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\ja-JP\Xceed.Wpf.AvalonDock.resources.dll
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\ro\Xceed.Wpf.AvalonDock.resources.dll
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\ru\Xceed.Wpf.AvalonDock.resources.dll
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\sv\Xceed.Wpf.AvalonDock.resources.dll
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\System.Management.dll
-D:\jaspreet\Eddy\8F\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Management.dll
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\Assets\Magkraft.jpg
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\PartTypeData.json
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\8F.exe
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\Scripts\script.txt
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\8F.dll.config
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\8F.deps.json
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\8F.runtimeconfig.json
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\8F.dll
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\8F.pdb
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.Aero.dll
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.Metro.dll
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.dll
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\Xceed.Wpf.Toolkit.dll
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\Npgsql.dll
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\QuestPDF.dll
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\System.IO.Ports.dll
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\System.Management.dll
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\de\Xceed.Wpf.AvalonDock.resources.dll
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\es\Xceed.Wpf.AvalonDock.resources.dll
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\fr\Xceed.Wpf.AvalonDock.resources.dll
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\hu\Xceed.Wpf.AvalonDock.resources.dll
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\it\Xceed.Wpf.AvalonDock.resources.dll
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\ja-JP\Xceed.Wpf.AvalonDock.resources.dll
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\ro\Xceed.Wpf.AvalonDock.resources.dll
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\ru\Xceed.Wpf.AvalonDock.resources.dll
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\sv\Xceed.Wpf.AvalonDock.resources.dll
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-Black.ttf
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-BlackItalic.ttf
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-Bold.ttf
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-BoldItalic.ttf
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-ExtraBold.ttf
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-ExtraBoldItalic.ttf
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-ExtraLight.ttf
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-ExtraLightItalic.ttf
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-Italic.ttf
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-Light.ttf
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-LightItalic.ttf
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-Medium.ttf
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-MediumItalic.ttf
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-Regular.ttf
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-SemiBold.ttf
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-SemiBoldItalic.ttf
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-Thin.ttf
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-ThinItalic.ttf
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\OFL.txt
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\linux-arm64\native\libQuestPdfSkia.so
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libQuestPdfSkia.so
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\osx-arm64\native\libQuestPdfSkia.dylib
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libQuestPdfSkia.dylib
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\win-x64\native\QuestPdfSkia.dll
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\linux-arm\native\libSystem.IO.Ports.Native.so
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\linux-arm64\native\libSystem.IO.Ports.Native.so
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libSystem.IO.Ports.Native.so
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\osx-arm64\native\libSystem.IO.Ports.Native.dylib
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libSystem.IO.Ports.Native.dylib
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.IO.Ports.dll
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.IO.Ports.dll
-D:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Management.dll
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.csproj.AssemblyReference.cache
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\App.g.cs
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F_Content.g.cs
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F_MarkupCompile.cache
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F_MarkupCompile.lref
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.g.resources
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.GeneratedMSBuildEditorConfig.editorconfig
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.AssemblyInfoInputs.cache
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.AssemblyInfo.cs
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.csproj.CoreCompileInputs.cache
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.sourcelink.json
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.csproj.Up2Date
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.dll
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.pdb
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.genruntimeconfig.cache
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\AutoEllipse.baml
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\ChannelRemappingWindow.baml
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\ExportProfilePickerWindow.baml
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\MakeEllipseSelection.baml
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\OpenSourceSelectionDialog.baml
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\OperatorMaster.baml
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\PartConfigReNew.baml
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\PartFamilyMaster.baml
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\SaveProfileDialog.baml
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\AutoEllipse.g.cs
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\ChannelRemappingWindow.g.cs
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\CircleSetting.g.cs
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\ExportProfilePickerWindow.g.cs
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\Freq.g.cs
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\Logs.g.cs
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\LogsAll.g.cs
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\MainWindow.g.cs
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\MakeEllipseSelection.g.cs
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\OpenSourceSelectionDialog.g.cs
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\OperatorMaster.g.cs
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\PartConfig.g.cs
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\PartConfigReNew.g.cs
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\PartFamilyMaster.g.cs
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\RenewBatchWiseLog.g.cs
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\Report.g.cs
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\SaveProfileDialog.g.cs
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\TestWindow.g.cs
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\CircleSetting.baml
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\Freq.baml
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\Logs.baml
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\LogsAll.baml
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\MainWindow.baml
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\PartConfig.baml
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\RenewBatchWiseLog.baml
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\Report.baml
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\TestWindow.baml
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\Assets\Magkraft.jpg
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\PartTypeData.json
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\8F.exe
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\Scripts\script.txt
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\8F.dll.config
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\8F.deps.json
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\8F.runtimeconfig.json
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\8F.dll
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\8F.pdb
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.dll
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\Xceed.Wpf.Toolkit.dll
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
 d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\NModbus.dll
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\ModbusTestPanel.baml
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\ModbusTestPanel.g.cs
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\ChangePasswordDialog.baml
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\FirstRunSetupDialog.baml
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\LoginDialog.baml
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\ChangePasswordDialog.g.cs
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\FirstRunSetupDialog.g.cs
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\LoginDialog.g.cs
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\ConfigChangeDetailsDialog.baml
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\LastChangeNoticeDialog.baml
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\ConfigChangeDetailsDialog.g.cs
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\LastChangeNoticeDialog.g.cs
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\RemoteShutdownCountdownWindow.baml
-D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\RemoteShutdownCountdownWindow.g.cs
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\Npgsql.dll
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\QuestPDF.dll
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\System.IO.Ports.dll
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\System.Management.dll
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\de\Xceed.Wpf.AvalonDock.resources.dll
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\es\Xceed.Wpf.AvalonDock.resources.dll
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\fr\Xceed.Wpf.AvalonDock.resources.dll
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\hu\Xceed.Wpf.AvalonDock.resources.dll
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\it\Xceed.Wpf.AvalonDock.resources.dll
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\ja-JP\Xceed.Wpf.AvalonDock.resources.dll
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\ro\Xceed.Wpf.AvalonDock.resources.dll
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\ru\Xceed.Wpf.AvalonDock.resources.dll
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\sv\Xceed.Wpf.AvalonDock.resources.dll
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-Black.ttf
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-BlackItalic.ttf
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-Bold.ttf
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-BoldItalic.ttf
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-ExtraBold.ttf
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-ExtraBoldItalic.ttf
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-ExtraLight.ttf
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-ExtraLightItalic.ttf
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-Italic.ttf
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-Light.ttf
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-LightItalic.ttf
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-Medium.ttf
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-MediumItalic.ttf
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-Regular.ttf
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-SemiBold.ttf
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-SemiBoldItalic.ttf
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-Thin.ttf
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\Lato-ThinItalic.ttf
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\any\native\LatoFont\OFL.txt
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\linux-arm64\native\libQuestPdfSkia.so
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libQuestPdfSkia.so
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\osx-arm64\native\libQuestPdfSkia.dylib
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libQuestPdfSkia.dylib
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\win-x64\native\QuestPdfSkia.dll
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\linux-arm\native\libSystem.IO.Ports.Native.so
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\linux-arm64\native\libSystem.IO.Ports.Native.so
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libSystem.IO.Ports.Native.so
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\osx-arm64\native\libSystem.IO.Ports.Native.dylib
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libSystem.IO.Ports.Native.dylib
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.IO.Ports.dll
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.IO.Ports.dll
+d:\New folder\Eddy\8F\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Management.dll
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.csproj.AssemblyReference.cache
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\AutoEllipse.baml
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\ChangePasswordDialog.baml
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\ChannelRemappingWindow.baml
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\ConfigChangeDetailsDialog.baml
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\ExportProfilePickerWindow.baml
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\FirstRunSetupDialog.baml
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\LastChangeNoticeDialog.baml
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\LoginDialog.baml
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\MakeEllipseSelection.baml
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\ModbusTestPanel.baml
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\OpenSourceSelectionDialog.baml
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\OperatorMaster.baml
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\PartConfigReNew.baml
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\PartFamilyMaster.baml
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\RemoteShutdownCountdownWindow.baml
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\SaveProfileDialog.baml
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\AutoEllipse.g.cs
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\ChangePasswordDialog.g.cs
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\ChannelRemappingWindow.g.cs
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\CircleSetting.g.cs
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\ConfigChangeDetailsDialog.g.cs
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\ExportProfilePickerWindow.g.cs
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\FirstRunSetupDialog.g.cs
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\Freq.g.cs
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\LastChangeNoticeDialog.g.cs
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\LoginDialog.g.cs
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\Logs.g.cs
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\LogsAll.g.cs
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\MainWindow.g.cs
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\MakeEllipseSelection.g.cs
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\ModbusTestPanel.g.cs
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\OpenSourceSelectionDialog.g.cs
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\OperatorMaster.g.cs
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\PartConfig.g.cs
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\PartConfigReNew.g.cs
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\PartFamilyMaster.g.cs
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\RemoteShutdownCountdownWindow.g.cs
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\RenewBatchWiseLog.g.cs
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\Report.g.cs
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\SaveProfileDialog.g.cs
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\TestWindow.g.cs
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\App.g.cs
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F_Content.g.cs
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F_MarkupCompile.cache
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F_MarkupCompile.lref
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\CircleSetting.baml
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\Freq.baml
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\Logs.baml
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\LogsAll.baml
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\MainWindow.baml
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\PartConfig.baml
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\RenewBatchWiseLog.baml
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\Report.baml
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\TestWindow.baml
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.g.resources
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.GeneratedMSBuildEditorConfig.editorconfig
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.AssemblyInfoInputs.cache
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.AssemblyInfo.cs
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.csproj.CoreCompileInputs.cache
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.sourcelink.json
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.csproj.Up2Date
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.dll
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.pdb
+d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.genruntimeconfig.cache

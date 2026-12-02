@@ -106,19 +106,27 @@ namespace _8F.Services
         }
         public static bool IsBinRequired = false;
         public static int ERRCode = 0;
+        public static string FailedPortName { get; set; } = string.Empty;
+        public static string PortFailureStage { get; set; } = string.Empty;
+        public static string PortOpenError { get; set; } = string.Empty;
+        public static string PortFailureExceptionType { get; set; } = string.Empty;
+        public static string PortFailureExceptionMessage { get; set; } = string.Empty;
+        private static Exception? _lastOpenException;
         public static string Code = string.Empty;
         public static bool IsJSON = false;
         public static bool IsLogRequiredOnBalance = false;
         public static bool IsAutoEllipseActive = false;
-        DispatcherTimer dispatcherTimer = new();
-        TcpClient? client;
-        NetworkStream? stream;
+        public static volatile bool IsClosing = false;
+        public DispatcherTimer dispatcherTimer = new();
+        public TcpClient? client;
+        public NetworkStream? stream;
         public static bool PortAck = false ;
         public static string PortData = "";
         private ManualResetEvent _ackEvent = new ManualResetEvent(false);
 
         public void InitialPort(int communicationType, string portName, int baudRate, string ipAddress, int sport)
         {
+            IsClosing = false;
             CommunicationType = communicationType;
             PortName = portName;
             BaudRate = baudRate;
@@ -198,7 +206,7 @@ namespace _8F.Services
                         new Thread(() =>
                         {
                             ProcessPortData(message);
-                        }).Start();
+                        }) { IsBackground = true }.Start();
 
                     }
                     catch (Exception)
@@ -209,11 +217,13 @@ namespace _8F.Services
                 }
             }
         }
-        private void serialPort_DataReceived(object sender, System.IO.Ports.SerialDataReceivedEventArgs e)
+        public void serialPort_DataReceived(object sender, System.IO.Ports.SerialDataReceivedEventArgs e)
         {
+            if (IsClosing) return;
             try
             {
                 System.Threading.Thread.Sleep(50);
+                if (IsClosing) return;
                 SerialPort sp = (SerialPort)sender;
                 short[] data;
                 string indata = string.Empty;
@@ -252,7 +262,7 @@ namespace _8F.Services
                         }
                             
                         
-                    }).Start();
+                    }) { IsBackground = true }.Start();
                 }
 
             }
@@ -427,6 +437,10 @@ namespace _8F.Services
                         else
                         {
                             ERRCode = indata[4];
+                            if ((indata[4] == 26 || indata[4] == 27) && IsBalanceBusyEnable)
+                            {
+                                IsBalanceBusyEnable = false;
+                            }
                         }
                     }
                 }
@@ -537,13 +551,17 @@ namespace _8F.Services
                     {
                         IsSystemBusy = false;
                         ERRCode = res.ERR;
-                        if (res.ERR != 16 & res.ERR != 17)
+                        if (res.ERR != 16 && res.ERR != 17 && res.ERR != 26 && res.ERR != 27)
                         {
                             if (IsBalanceBusyEnable)
                             {
                                 IsResponseClearRequired = true;
                                 IsBalanceBusyEnable = false;
                             }
+                        }
+                        else if ((res.ERR == 26 || res.ERR == 27) && IsBalanceBusyEnable)
+                        {
+                            IsBalanceBusyEnable = false;
                         }
                     }
                 }
@@ -707,6 +725,118 @@ namespace _8F.Services
             }
         }
 
+        public static void ClearPortFailure()
+        {
+            FailedPortName = string.Empty;
+            PortFailureStage = string.Empty;
+            PortOpenError = string.Empty;
+            PortFailureExceptionType = string.Empty;
+            PortFailureExceptionMessage = string.Empty;
+            _lastOpenException = null;
+        }
+
+        public static void RecordNoReply(string? portName = null)
+        {
+            FailedPortName = !string.IsNullOrWhiteSpace(portName) ? portName : PortName;
+            PortFailureStage = "Write/Read";
+            PortOpenError = "Port opened successfully but the instrument did not reply.";
+            PortFailureExceptionType = string.Empty;
+            PortFailureExceptionMessage = string.Empty;
+            _lastOpenException = null;
+        }
+
+        public static void RecordPortFailure(string? portName, string stage, Exception ex)
+        {
+            if (stage == "Write/Read" && ReferenceEquals(ex, _lastOpenException))
+            {
+                return;
+            }
+            FailedPortName = !string.IsNullOrWhiteSpace(portName) ? portName : PortName;
+            PortFailureStage = stage;
+            PortOpenError = MapExceptionToCause(ex);
+            PortFailureExceptionType = ex.GetType().FullName ?? ex.GetType().Name;
+            PortFailureExceptionMessage = ex.Message;
+            if (stage == "Open")
+            {
+                _lastOpenException = ex;
+            }
+        }
+
+        private static string MapExceptionToCause(Exception ex)
+        {
+            if (ex is ArgumentOutOfRangeException)
+            {
+                return "Invalid or unsupported port settings.";
+            }
+            if (ex is FileNotFoundException || ex is ArgumentException)
+            {
+                return "The configured port does not exist or the port name is invalid.";
+            }
+            if (ex is UnauthorizedAccessException)
+            {
+                return "The port is in use by another program or access is denied.";
+            }
+            if (ex is InvalidOperationException)
+            {
+                return "Invalid port state or unsupported port settings.";
+            }
+            if (ex is TimeoutException)
+            {
+                return "The communication operation timed out.";
+            }
+            if (ex is IOException)
+            {
+                const int errorFileNotFound = unchecked((int)0x80070002);
+                const int errorPathNotFound = unchecked((int)0x80070003);
+                const int errorAccessDenied = unchecked((int)0x80070005);
+                if (ex.HResult == errorFileNotFound || ex.HResult == errorPathNotFound ||
+                    ex.Message.Contains("file not found", StringComparison.OrdinalIgnoreCase) ||
+                    ex.Message.Contains("path not found", StringComparison.OrdinalIgnoreCase) ||
+                    ex.Message.Contains("does not exist", StringComparison.OrdinalIgnoreCase))
+                {
+                    return "The configured port does not exist or the port name is invalid.";
+                }
+                if (ex.HResult == errorAccessDenied)
+                {
+                    return "The port is in use by another program or access is denied.";
+                }
+                return "The device was disconnected, removed, or failed during communication.";
+            }
+            if (ex is SocketException sockEx)
+            {
+                return $"Network/TCP connection failed ({sockEx.SocketErrorCode}).";
+            }
+            return ex.Message;
+        }
+
+        public static void OpenSerialPort(SerialPort serialPort, string? fallbackPortName = null, bool recordFailure = true)
+        {
+            try
+            {
+                serialPort.Open();
+                if (recordFailure)
+                {
+                    ClearPortFailure();
+                }
+            }
+            catch (Exception ex)
+            {
+                if (recordFailure)
+                {
+                    string portName = !string.IsNullOrWhiteSpace(serialPort?.PortName)
+                        ? serialPort.PortName
+                        : (fallbackPortName ?? PortName);
+                    RecordPortFailure(portName, "Open", ex);
+                }
+                throw;
+            }
+        }
+
+        private void OpenSerialPort()
+        {
+            OpenSerialPort(port, PortName);
+        }
+
         public bool WriteDataInBytes(byte[] data, bool isFrombak = false)
         {
 
@@ -725,7 +855,7 @@ namespace _8F.Services
 
                     if (!port.IsOpen)
                     {
-                        port.Open();
+                        OpenSerialPort();
                         if (isFrombak)
                         {
                             port.DtrEnable = true;
@@ -766,6 +896,7 @@ namespace _8F.Services
 
                         if (!received)
                         {
+                            RecordNoReply(PortName);
                             return false;
                         }
                     }
@@ -782,11 +913,18 @@ namespace _8F.Services
                         }
                     }
 
+                    if (string.IsNullOrEmpty(PortData))
+                    {
+                        RecordNoReply(PortName);
+                        return false;
+                    }
+
                     byte[] result = new byte[1];
                     result[0] = Convert.ToByte(PortData[0]);
 
                     if (result[0] == '0' || result[0] == '2' || result[0] == '3' || result[0] == '4')
                     {
+                        ClearPortFailure();
                         if (result[0] == '2')
                         {
                             DeviceCOM.IsSystemBusy = true;
@@ -807,8 +945,9 @@ namespace _8F.Services
                 }                
                 return false;
             }
-            catch (Exception)
+            catch (Exception ex)
             {
+                RecordPortFailure(CommunicationType == 0 ? PortName : $"{IpAddress}:{SPort}", "Write/Read", ex);
                 if (CommunicationType == 1)
                 {
                     dispatcherTimer.Start();
@@ -835,7 +974,7 @@ namespace _8F.Services
 
                     if (!port.IsOpen)
                     {
-                        port.Open();
+                        OpenSerialPort();
                         if (isFrombak)
                         {
                             port.DtrEnable = true;
@@ -867,6 +1006,7 @@ namespace _8F.Services
 
                         if (!received)
                         {
+                            RecordNoReply(PortName);
                             return false;
                         }
                     }
@@ -883,11 +1023,18 @@ namespace _8F.Services
                         }
                     }
                     
+                    if (string.IsNullOrEmpty(PortData))
+                    {
+                        RecordNoReply(PortName);
+                        return false;
+                    }
+
                     byte[] result = new byte[1];
                     result[0] = Convert.ToByte(PortData[0]);
 
                     if (result[0] == '0' || result[0] == '2' || result[0] == '3' || result[0] == '4')
                     {
+                        ClearPortFailure();
                         if (result[0] == '2')
                         {
                             DeviceCOM.IsSystemBusy = true;
@@ -930,6 +1077,7 @@ namespace _8F.Services
                         {
                             if (buffer[0] == '0' || buffer[0] == '2')
                             {
+                                ClearPortFailure();
                                 if (buffer[0] == '2')
                                 {
                                     DeviceCOM.IsSystemBusy = true;
@@ -938,6 +1086,7 @@ namespace _8F.Services
                                 return true;
                             }
                         }
+                        ClearPortFailure();
                         dispatcherTimer?.Start();
                         return true;
                     }
@@ -946,8 +1095,12 @@ namespace _8F.Services
                 }
                 return false;
             }
-            catch (Exception)
+            catch (Exception ex)
             {
+                RecordPortFailure(
+                    CommunicationType == 0 ? PortName : $"{IpAddress}:{SPort}",
+                    CommunicationType == 1 && client?.Connected != true ? "Open" : "Write/Read",
+                    ex);
                 if (CommunicationType == 1)
                 {
                     dispatcherTimer.Start();
@@ -970,7 +1123,7 @@ namespace _8F.Services
 
                     if (!port.IsOpen)
                     {
-                        port.Open();
+                        OpenSerialPort();
                     }
 
                     //this.port.ReadExisting();
@@ -986,6 +1139,12 @@ namespace _8F.Services
                         {
                             PortAck = false;
                         }
+                    }
+
+                    if (string.IsNullOrEmpty(PortData))
+                    {
+                        RecordNoReply(PortName);
+                        return false;
                     }
 
                     byte[] result = new byte[1];
@@ -1018,6 +1177,11 @@ namespace _8F.Services
                         int received = stream.Read(buffer);
                         stream.Flush();
                         dispatcherTimer?.Start();
+                        if (buffer.Length == 0)
+                        {
+                            RecordNoReply($"{IpAddress}:{SPort}");
+                            return false;
+                        }
                         if (buffer[0] == 21)
                         {
                             DeviceCOM.IsSystemBusy = true;
@@ -1025,10 +1189,15 @@ namespace _8F.Services
                     }
                     dispatcherTimer?.Start();
                 }
+                ClearPortFailure();
                 return true;
             }
-            catch (Exception)
+            catch (Exception ex)
             {
+                RecordPortFailure(
+                    CommunicationType == 0 ? PortName : $"{IpAddress}:{SPort}",
+                    CommunicationType == 1 && client?.Connected != true ? "Open" : "Write/Read",
+                    ex);
                 if (CommunicationType == 1)
                 {
                     dispatcherTimer?.Start();
@@ -1051,7 +1220,7 @@ namespace _8F.Services
 
                     if (!port.IsOpen)
                     {
-                        port.Open();
+                        OpenSerialPort();
                     }
                     //this.port.ReadExisting();
                     PortAck = true;
@@ -1077,6 +1246,12 @@ namespace _8F.Services
                         }
                     }
 
+                    if (string.IsNullOrEmpty(PortData) || PortData.Length < 2)
+                    {
+                        RecordNoReply(PortName);
+                        return false;
+                    }
+
                     byte[] result = new byte[1];
                     result[0] = Convert.ToByte(PortData[1]);
 
@@ -1085,11 +1260,13 @@ namespace _8F.Services
                         DeviceCOM.IsSystemBusy = true;
                         busyStamp = System.DateTime.Now;
                     }
+                    ClearPortFailure();
                 }              
                 return true;
             }
-            catch (Exception)
+            catch (Exception ex)
             {
+                RecordPortFailure(CommunicationType == 0 ? PortName : $"{IpAddress}:{SPort}", "Write/Read", ex);
                 if (CommunicationType == 1)
                 {
                     dispatcherTimer.Start();
@@ -1115,7 +1292,7 @@ namespace _8F.Services
 
                 if (!port.IsOpen)
                 {
-                    port.Open();
+                    OpenSerialPort();
                 }
                 this.port.ReadExisting();
                 this.port.Write(data);
@@ -1130,11 +1307,12 @@ namespace _8F.Services
                 port.DataReceived += serialPort_DataReceived;
                 if (!port.IsOpen)
                 {
-                    port.Open();
+                    OpenSerialPort();
                 }
                 
                 if (!string.IsNullOrEmpty(sData))
                 {
+                    ClearPortFailure();
                     var parsed = JsonConvert.DeserializeObject<GetSerialNumber>(sData);
                     if (parsed != null)
                     {
@@ -1144,9 +1322,9 @@ namespace _8F.Services
                     }
                 }
             }
-            catch (Exception)
+            catch (Exception ex)
             {
-                
+                RecordPortFailure(PortName, "Write/Read", ex);
             }
 
             return getSerialNumber;

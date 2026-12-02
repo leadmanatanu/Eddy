@@ -114,6 +114,10 @@ namespace _8F
 
             // 5. Authenticated -> Launch MainWindow
             var mainWindow = new MainWindow();
+            if (mainWindow.IsExiting)
+            {
+                return;
+            }
             MainWindow = mainWindow;
             ShutdownMode = ShutdownMode.OnMainWindowClose;
             mainWindow.Show();

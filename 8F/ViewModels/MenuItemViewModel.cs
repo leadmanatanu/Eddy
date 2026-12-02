@@ -194,6 +194,11 @@ namespace _8F.ViewModels
                             var rat = mainWindow.ImplementChanges(0);
                             if (!rat)
                             {
+                                if (mainWindow.portCOM != null && MainWindow.IsExitOnNoResponseEnabled())
+                                {
+                                    mainWindow.ExitDueToNoResponse();
+                                    return;
+                                }
                                 msg = "No response from the system, please reboot the ECT Instrument";
                             }
                             else
@@ -255,6 +260,11 @@ namespace _8F.ViewModels
                         var msg = "Channel-1 Configuration copied to others successfully!!";
                         if (!rat && mainWindow.portCOM != null)
                         {
+                            if (MainWindow.IsExitOnNoResponseEnabled())
+                            {
+                                mainWindow.ExitDueToNoResponse();
+                                return;
+                            }
                             msg = "No response from the system, please reboot the ECT Instrument";
                         }
                         MessageBox.Show(msg, "Information");
@@ -297,6 +307,11 @@ namespace _8F.ViewModels
                         var rat = mainWindow.ImplementChanges(0);
                         if (!rat)
                         {
+                            if (mainWindow.portCOM != null && MainWindow.IsExitOnNoResponseEnabled())
+                            {
+                                mainWindow.ExitDueToNoResponse();
+                                return;
+                            }
                             var msg = "No response from the system, please reboot the ECT Instrument";
                             MessageBox.Show(msg, "Information");
                         }

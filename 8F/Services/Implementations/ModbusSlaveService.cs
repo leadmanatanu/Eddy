@@ -211,12 +211,12 @@ namespace _8F.Services.Implementations
 
         public void Start(int port = DefaultPort, int heartbeatIntervalMs = DefaultHeartbeatIntervalMs, int? channelCount = null)
         {
-            StartAsync(port, heartbeatIntervalMs, channelCount).GetAwaiter().GetResult();
+            Task.Run(() => StartAsync(port, heartbeatIntervalMs, channelCount)).GetAwaiter().GetResult();
         }
 
         public async Task StartAsync(int port = DefaultPort, int heartbeatIntervalMs = DefaultHeartbeatIntervalMs, int? channelCount = null)
         {
-            await _startStopLock.WaitAsync();
+            await _startStopLock.WaitAsync().ConfigureAwait(false);
             try
             {
                 if (IsRunning) return;
@@ -341,7 +341,7 @@ namespace _8F.Services.Implementations
                 };
                 StatusDescription = $"Failed: {reason}";
                 ModbusLogger.Error($"[Modbus TCP Slave] Bind failed: {reason}", sex);
-                await StopInternalAsync();
+                await StopInternalAsync().ConfigureAwait(false);
                 throw new InvalidOperationException($"Failed to start Modbus TCP Slave on {BindAddress}:{Port}: {reason}", sex);
             }
             catch (Exception ex)
@@ -349,7 +349,7 @@ namespace _8F.Services.Implementations
                 IsRunning = false;
                 StatusDescription = $"Failed: {ex.Message}";
                 ModbusLogger.Error($"[Modbus TCP Slave] Failed to start on {BindAddress}:{Port}: {ex.Message}", ex);
-                await StopInternalAsync();
+                await StopInternalAsync().ConfigureAwait(false);
                 throw;
             }
             finally
@@ -360,15 +360,15 @@ namespace _8F.Services.Implementations
 
         public void Stop()
         {
-            StopAsync().GetAwaiter().GetResult();
+            Task.Run(() => StopAsync()).GetAwaiter().GetResult();
         }
 
         public async Task StopAsync()
         {
-            await _startStopLock.WaitAsync();
+            await _startStopLock.WaitAsync().ConfigureAwait(false);
             try
             {
-                await StopInternalAsync();
+                await StopInternalAsync().ConfigureAwait(false);
             }
             finally
             {
@@ -411,7 +411,7 @@ namespace _8F.Services.Implementations
 
                 if (tasksToWait.Count > 0)
                 {
-                    await Task.WhenAny(Task.WhenAll(tasksToWait), Task.Delay(500));
+                    await Task.WhenAny(Task.WhenAll(tasksToWait), Task.Delay(500)).ConfigureAwait(false);
                 }
 
                 ModbusLogger.Info("[Modbus TCP Slave] Stopped.");

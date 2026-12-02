@@ -161,7 +161,19 @@ namespace _8F
         {
             if (!ValidateMachine())
             {
+                IsExiting = true;
                 Close();
+                if (Application.Current != null)
+                {
+                    if (Application.Current.Dispatcher.CheckAccess())
+                    {
+                        Application.Current.Shutdown();
+                    }
+                    else
+                    {
+                        Application.Current.Dispatcher.Invoke(() => Application.Current.Shutdown());
+                    }
+                }
                 return;
             }
 
@@ -409,22 +421,30 @@ namespace _8F
             dispatcherTimer.Interval = TimeSpan.FromMilliseconds(100);
             dispatcherTimer.Start();
 
-            Status status = new Status() { FC = 23 };
-
             bool rat = false;
-            var IsJSON = Convert.ToBoolean(System.Configuration.ConfigurationManager.AppSettings["IsJSON"]);
-            if (IsJSON)
+            if (portCOM != null)
             {
-                rat = portCOM.GetSystemStatus(JsonConvert.SerializeObject(status));
-            }
-            else
-            {
-                byte[] data = new byte[5];
-                data[0] = Convert.ToByte(2);
-                data[1] = Convert.ToByte(23);
-                data[2] = Convert.ToByte(0);
+                Status status = new Status() { FC = 23 };
+                var IsJSON = Convert.ToBoolean(System.Configuration.ConfigurationManager.AppSettings["IsJSON"]);
+                if (IsJSON)
+                {
+                    rat = portCOM.GetSystemStatus(JsonConvert.SerializeObject(status));
+                }
+                else
+                {
+                    byte[] data = new byte[5];
+                    data[0] = Convert.ToByte(2);
+                    data[1] = Convert.ToByte(23);
+                    data[2] = Convert.ToByte(0);
 
-                rat = portCOM.GetSystemStatusInBytes(data);
+                    rat = portCOM.GetSystemStatusInBytes(data);
+                }
+
+                if (!rat && IsExitOnNoResponseEnabled())
+                {
+                    ExitDueToNoResponse();
+                    return;
+                }
             }
 
             if (DeviceCOM.IsSystemBusy || !rat)
@@ -435,6 +455,137 @@ namespace _8F
             {
                 var ratval = ImplementChanges(0);
             }
+        }
+
+        public bool IsExiting { get; private set; }
+        private static bool _hasShownPortErrorPopup;
+
+        public static bool IsExitOnNoResponseEnabled()
+        {
+            var value = System.Configuration.ConfigurationManager.AppSettings["ExitOnNoResponse"];
+            return !string.Equals(value?.Trim(), "false", StringComparison.OrdinalIgnoreCase);
+        }
+
+        public void ExitDueToNoResponse()
+        {
+            IsExiting = true;
+            dispatcherTimer?.Stop();
+            portCOM?.dispatcherTimer?.Stop();
+            if (!_hasShownPortErrorPopup && portCOM != null)
+            {
+                _hasShownPortErrorPopup = true;
+                string message = BuildCommunicationErrorMessage();
+
+                if (Application.Current != null)
+                {
+                    if (Application.Current.Dispatcher.CheckAccess())
+                    {
+                        MessageBox.Show(message, "Error Information");
+                    }
+                    else
+                    {
+                        Application.Current.Dispatcher.Invoke(() => MessageBox.Show(message, "Error Information"));
+                    }
+                }
+            }
+            CloseHardwareConnections(sendShutdownCommand: false);
+            if (Application.Current != null)
+            {
+                if (Application.Current.Dispatcher.CheckAccess())
+                {
+                    Application.Current.Shutdown();
+                }
+                else
+                {
+                    Application.Current.Dispatcher.Invoke(() => Application.Current.Shutdown());
+                }
+            }
+        }
+
+        private string BuildCommunicationErrorMessage()
+        {
+            var sb = new System.Text.StringBuilder();
+            sb.AppendLine("Cannot communicate with the ECT instrument.");
+            sb.AppendLine();
+
+            if (CommunicationType == 0)
+            {
+                string portName = !string.IsNullOrWhiteSpace(DeviceCOM.FailedPortName)
+                    ? DeviceCOM.FailedPortName
+                    : (!string.IsNullOrWhiteSpace(portCOM?.port?.PortName)
+                        ? portCOM.port.PortName
+                        : DeviceCOM.PortName);
+                if (!string.IsNullOrWhiteSpace(portName))
+                {
+                    sb.AppendLine($"Port: {portName} (App.config key PortName)");
+                }
+
+                if (portCOM?.port != null)
+                {
+                    var p = portCOM.port;
+                    string stopBitsText = p.StopBits switch
+                    {
+                        StopBits.One => "1 stop bit",
+                        StopBits.OnePointFive => "1.5 stop bits",
+                        StopBits.Two => "2 stop bits",
+                        StopBits.None => "no stop bits",
+                        _ => $"{p.StopBits} stop bits"
+                    };
+                    sb.AppendLine($"Settings: {p.BaudRate}, {p.Parity} parity, {p.DataBits} data bits, {stopBitsText}");
+                }
+            }
+            else if (CommunicationType == 1)
+            {
+                string host = !string.IsNullOrWhiteSpace(DeviceCOM.FailedPortName)
+                    ? DeviceCOM.FailedPortName
+                    : (!string.IsNullOrWhiteSpace(DeviceCOM.IpAddress) ? $"{DeviceCOM.IpAddress}:{DeviceCOM.SPort}" : string.Empty);
+                if (!string.IsNullOrWhiteSpace(host))
+                {
+                    sb.AppendLine($"Host: {host} (App.config keys IP / Port)");
+                }
+            }
+
+            string cause = DeviceCOM.PortOpenError;
+            if (string.IsNullOrWhiteSpace(cause) && (portCOM?.port?.IsOpen == true || CommunicationType == 1))
+            {
+                cause = "Port opened successfully but the instrument did not reply.";
+            }
+            if (!string.IsNullOrWhiteSpace(cause))
+            {
+                sb.AppendLine($"Cause: {cause}");
+            }
+
+            if (!string.IsNullOrWhiteSpace(DeviceCOM.PortFailureExceptionType) &&
+                !string.IsNullOrWhiteSpace(DeviceCOM.PortFailureExceptionMessage))
+            {
+                sb.AppendLine($"Details: {DeviceCOM.PortFailureExceptionType}: {DeviceCOM.PortFailureExceptionMessage}");
+            }
+            else if (!string.IsNullOrWhiteSpace(DeviceCOM.PortFailureExceptionMessage))
+            {
+                sb.AppendLine($"Details: {DeviceCOM.PortFailureExceptionMessage}");
+            }
+
+            if (CommunicationType == 0)
+            {
+                string availablePorts;
+                try
+                {
+                    var ports = SerialPort.GetPortNames().OrderBy(n => n, StringComparer.OrdinalIgnoreCase).ToArray();
+                    availablePorts = ports.Length > 0 ? string.Join(", ", ports) : "none detected";
+                }
+                catch
+                {
+                    availablePorts = "unavailable";
+                }
+                sb.AppendLine($"Ports available on this PC: {availablePorts}");
+            }
+
+            sb.AppendLine();
+            sb.Append(CommunicationType == 0
+                ? "What to check: the ECT instrument is powered on and connected, PortName in App.config matches the correct port, no other program is using the port, and the cable/driver is working."
+                : "What to check: the ECT instrument is powered on and connected, IP and Port in App.config match the instrument, and the network connection is working.");
+
+            return sb.ToString();
         }
 
         public void BuildMenuItems()
@@ -994,10 +1145,23 @@ namespace _8F
 
         private void OnDataReceived(object sender, SerialDataReceivedEventArgs e)
         {
+            if (IsExiting || DeviceCOM.IsClosing) return;
             System.Threading.Thread.Sleep(20);
+            if (IsExiting || DeviceCOM.IsClosing) return;
             if (_serialPort == null) return;
             string data = _serialPort.ReadExisting();
             ProcessCode(data);
+        }
+
+        private void SafeInvoke(Action action)
+        {
+            if (IsExiting || DeviceCOM.IsClosing || Dispatcher.HasShutdownStarted) return;
+            try
+            {
+                Dispatcher.Invoke(DispatcherPriority.Normal, TimeSpan.FromMilliseconds(500), action);
+            }
+            catch (TimeoutException) { }
+            catch (TaskCanceledException) { }
         }
 
         private void ProcessCode(string data)
@@ -1007,7 +1171,7 @@ namespace _8F
                 if ((DateTime.Now - CodeReadTime).TotalMilliseconds > CodeReadGapInMS)
                 {
                     // Read all available data                    
-                    Dispatcher.Invoke(() =>
+                    SafeInvoke(() =>
                     {
                         lblCode.Content = data;
                     });
@@ -1016,7 +1180,7 @@ namespace _8F
                         CodeReadTime = DateTime.Now;
                         if (DeviceCOM.IsSystemBusy)
                         {
-                            Dispatcher.Invoke(() =>
+                            SafeInvoke(() =>
                             {
                                 lblCode.Content = "System is busy so you can not perform this command, please wait...";
                             });
@@ -1026,7 +1190,7 @@ namespace _8F
 
                             if (DeviceCOM.IsBalanceRequired)
                             {
-                                Dispatcher.Invoke(() =>
+                                SafeInvoke(() =>
                                 {
                                     lblCode.Content = "Unable to test because of balance command is required!";
                                 });
@@ -1063,7 +1227,7 @@ namespace _8F
 
                                     if (!rat)
                                     {
-                                        Dispatcher.Invoke(() =>
+                                        SafeInvoke(() =>
                                         {
                                             lblCode.Content = "Unable to start test due to the error in the communication!";
                                         });
@@ -1072,7 +1236,7 @@ namespace _8F
                                     {
                                         if (DeviceCOM.IsBalanceRequired)
                                         {
-                                            Dispatcher.Invoke(() =>
+                                            SafeInvoke(() =>
                                             {
                                                 lblCode.Content = "Unable to start test because of balance command is required!";
                                             });
@@ -1080,7 +1244,7 @@ namespace _8F
                                         }
                                         if (DeviceCOM.IsBinRequired)
                                         {
-                                            Dispatcher.Invoke(() =>
+                                            SafeInvoke(() =>
                                             {
                                                 lblCode.Content = "Please put the previous component to NG bin before starting the test!";
                                             });
@@ -1090,7 +1254,7 @@ namespace _8F
                                 }
                                 else
                                 {
-                                    Dispatcher.Invoke(() =>
+                                    SafeInvoke(() =>
                                     {
                                         lblCode.Content = "Please start log before scan the QR code!";
                                     });
@@ -1302,10 +1466,20 @@ namespace _8F
                 DeviceCOM.ERRCode = 0;
                 MessageBox.Show("Test failed, please reconfigure and rebalance the ECT Instrument.", "Error Information");
             }
+            else if (DeviceCOM.ERRCode == 26)
+            {
+                DeviceCOM.ERRCode = 0;
+                MessageBox.Show("Master coil is missing, please check the master coil connection.", "Error Information");
+            }
+            else if (DeviceCOM.ERRCode == 27)
+            {
+                DeviceCOM.ERRCode = 0;
+                MessageBox.Show("Test coil is missing, please check the test coil connection.", "Error Information");
+            }
 
             try
             {
-                if (_serialPort != null && !_serialPort.IsOpen)
+                if (!IsExiting && !DeviceCOM.IsClosing && !Dispatcher.HasShutdownStarted && _serialPort != null && !_serialPort.IsOpen)
                 {
                     _serialPort.Open();
                 }
@@ -1687,7 +1861,7 @@ namespace _8F
 
         public bool ImplementChanges(int ChangeType, int? targetChannelId = null)
         {
-            var rat = false;
+            bool? rat = null;
             if (portCOM != null && ChangeType == 0 && !targetChannelId.HasValue)
             {
                 FrequencyCount frequencyCount = new FrequencyCount() { FC = 1, C = FrequencyNo, NC = chNo };
@@ -2002,12 +2176,12 @@ namespace _8F
                             rat2 = portCOM.WriteDataInBytes(data1);
                         }
 
-                        rat = rat1 && rat2;
+                        rat = (rat ?? true) && rat1 && rat2;
                     }
                 }
             }
 
-            return portCOM != null ? rat : false;
+            return portCOM != null ? (rat ?? false) : false;
         }
 
         public void AddEllipses(Canvas cnBr1, GraphData graphData)
@@ -2485,37 +2659,135 @@ namespace _8F
             CloseHardwareConnections();
         }
 
-        public void CloseHardwareConnections()
+        private int _isClosingHardware = 0;
+
+        public void CloseHardwareConnections(bool sendShutdownCommand = true)
         {
-            if (isModbusServerEnable && modbusSlaveService != null)
+            if (Interlocked.CompareExchange(ref _isClosingHardware, 1, 0) != 0)
             {
-                modbusSlaveService.Stop();
+                return;
             }
 
-            if (portCOM == null) return;
-            if (CommunicationType == 0)
+            // Last-resort safety net so the OS releases the COM port if a thread/handler hangs on shutdown.
+            new Thread(() =>
             {
-                Status exitData = new Status() { FC = 24 };
+                Thread.Sleep(8000);
+                Environment.Exit(0);
+            }) { IsBackground = true }.Start();
 
-                bool rat = false;
-                var IsJSON = Convert.ToBoolean(System.Configuration.ConfigurationManager.AppSettings["IsJSON"]);
+            try { dispatcherTimer?.Stop(); } catch { }
+            try { portCOM?.dispatcherTimer?.Stop(); } catch { }
 
-                if (IsJSON)
+            try
+            {
+                var barcodePort = _serialPort;
+                _serialPort = null;
+                if (barcodePort != null)
                 {
-                    rat = portCOM.WriteData(JsonConvert.SerializeObject(exitData));
+                    try { barcodePort.DataReceived -= OnDataReceived; } catch { }
+                    try
+                    {
+                        var closeTask = Task.Run(() =>
+                        {
+                            try
+                            {
+                                if (barcodePort.IsOpen)
+                                    barcodePort.Close();
+                            }
+                            catch { }
+                            try { barcodePort.Dispose(); } catch { }
+                        });
+                        closeTask.Wait(1500);
+                    }
+                    catch { }
                 }
-                else
+            }
+            catch { }
+
+            try
+            {
+                if (modbusSlaveService != null && modbusSlaveService.IsRunning)
                 {
-                    byte[] data = new byte[5];
-                    data[0] = Convert.ToByte(2);
-                    data[1] = Convert.ToByte(24);
-                    data[2] = Convert.ToByte(0);
-
-                    rat = portCOM.WriteDataInBytes(data);
+                    modbusSlaveService.Stop();
                 }
+            }
+            catch { }
 
-                if (portCOM.port.IsOpen)
-                    portCOM.port.Close();
+            if (portCOM == null)
+            {
+                DeviceCOM.IsClosing = true;
+                return;
+            }
+
+            if (CommunicationType == 0 && portCOM.port != null && sendShutdownCommand && portCOM.port.IsOpen)
+            {
+                try
+                {
+                    Status exitData = new Status() { FC = 24 };
+
+                    bool rat = false;
+                    var IsJSON = Convert.ToBoolean(System.Configuration.ConfigurationManager.AppSettings["IsJSON"]);
+
+                    if (IsJSON)
+                    {
+                        rat = portCOM.WriteData(JsonConvert.SerializeObject(exitData));
+                    }
+                    else
+                    {
+                        byte[] data = new byte[5];
+                        data[0] = Convert.ToByte(2);
+                        data[1] = Convert.ToByte(24);
+                        data[2] = Convert.ToByte(0);
+
+                        rat = portCOM.WriteDataInBytes(data);
+                    }
+                }
+                catch { }
+            }
+
+            DeviceCOM.IsClosing = true;
+
+            if (CommunicationType == 0 && portCOM.port != null)
+            {
+                try
+                {
+                    var instrumentPort = portCOM.port;
+                    try { instrumentPort.DataReceived -= portCOM.serialPort_DataReceived; } catch { }
+                    try
+                    {
+                        var closeTask = Task.Run(() =>
+                        {
+                            try
+                            {
+                                if (instrumentPort.IsOpen)
+                                    instrumentPort.Close();
+                            }
+                            catch { }
+                            try { instrumentPort.Dispose(); } catch { }
+                        });
+                        closeTask.Wait(1500);
+                    }
+                    catch { }
+                }
+                catch { }
+            }
+            else if (CommunicationType == 1)
+            {
+                try
+                {
+                    portCOM.stream?.Close();
+                    portCOM.stream?.Dispose();
+                    portCOM.stream = null;
+                }
+                catch { }
+
+                try
+                {
+                    portCOM.client?.Close();
+                    portCOM.client?.Dispose();
+                    portCOM.client = null;
+                }
+                catch { }
             }
         }
         public void ClearGraphDataWithoutBalance(bool IsClearAll)
