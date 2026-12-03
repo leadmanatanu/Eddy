@@ -26,6 +26,7 @@ namespace _8F.Services
         public static bool IsResponseRefreshRequired = false;
         public static bool IsBalanceAll = false;
         public static bool IsBalanceBusyEnable = false;
+        public static bool IsBalanceCoilError = false;
         public static bool IsResponseClearRequired = false;
         public static int CommunicationType;
         public static string PortName = string.Empty;
@@ -120,9 +121,32 @@ namespace _8F.Services
         public DispatcherTimer dispatcherTimer = new();
         public TcpClient? client;
         public NetworkStream? stream;
-        public static bool PortAck = false ;
+        public static volatile bool PortAck = false;
         public static string PortData = "";
         private ManualResetEvent _ackEvent = new ManualResetEvent(false);
+        private readonly object _ackLock = new object();
+        private int _expectedAckLength = 1;
+
+        private void BeginAckWait(int expectedLength = 1)
+        {
+            lock (_ackLock)
+            {
+                _expectedAckLength = expectedLength;
+                PortData = "";
+                PortAck = true;
+                _ackEvent.Reset();
+            }
+        }
+
+        private bool WaitForAck(int timeoutMs)
+        {
+            _ackEvent.WaitOne(timeoutMs);
+            lock (_ackLock)
+            {
+                PortAck = false;
+                return !string.IsNullOrEmpty(PortData) && PortData.Length >= _expectedAckLength;
+            }
+        }
 
         public void InitialPort(int communicationType, string portName, int baudRate, string ipAddress, int sport)
         {
@@ -228,12 +252,24 @@ namespace _8F.Services
                 short[] data;
                 string indata = string.Empty;
                 
-                if (PortAck)
+                bool handledAsAck = false;
+                lock (_ackLock)
                 {
-                    indata = sp.ReadExisting();
-                    PortData = indata;
-                    PortAck = false;
-                    _ackEvent.Set();  // signal that data is received
+                    if (PortAck)
+                    {
+                        indata = sp.ReadExisting();
+                        PortData += indata;
+                        if (PortData.Length >= _expectedAckLength)
+                        {
+                            PortAck = false;
+                            _ackEvent.Set();  // signal that data is received
+                        }
+                        handledAsAck = true;
+                    }
+                }
+                if (handledAsAck)
+                {
+                    return;
                 }
                 else
                 {
@@ -434,13 +470,14 @@ namespace _8F.Services
                                 IsBalanceBusyEnable = false;
                             }
                         }
-                        else
+                        else if (indata.Length > 4)
                         {
-                            ERRCode = indata[4];
-                            if ((indata[4] == 26 || indata[4] == 27) && IsBalanceBusyEnable)
+                            if ((indata[4] == 26 || indata[4] == 27 || indata[4] == 28) && IsBalanceBusyEnable)
                             {
+                                IsBalanceCoilError = true;
                                 IsBalanceBusyEnable = false;
                             }
+                            ERRCode = indata[4];
                         }
                     }
                 }
@@ -550,8 +587,7 @@ namespace _8F.Services
                     else if (res?.FC == 22)
                     {
                         IsSystemBusy = false;
-                        ERRCode = res.ERR;
-                        if (res.ERR != 16 && res.ERR != 17 && res.ERR != 26 && res.ERR != 27)
+                        if (res.ERR != 16 && res.ERR != 17 && res.ERR != 26 && res.ERR != 27 && res.ERR != 28)
                         {
                             if (IsBalanceBusyEnable)
                             {
@@ -559,10 +595,12 @@ namespace _8F.Services
                                 IsBalanceBusyEnable = false;
                             }
                         }
-                        else if ((res.ERR == 26 || res.ERR == 27) && IsBalanceBusyEnable)
+                        else if ((res.ERR == 26 || res.ERR == 27 || res.ERR == 28) && IsBalanceBusyEnable)
                         {
+                            IsBalanceCoilError = true;
                             IsBalanceBusyEnable = false;
                         }
+                        ERRCode = res.ERR;
                     }
                 }
                 else
@@ -865,8 +903,7 @@ namespace _8F.Services
                     }
 
                     //this.port.ReadExisting();
-                    PortAck = true;
-                    PortData = "";
+                    BeginAckWait(1);
 
                     ushort crc = ComputeCRC(data, 2);
 
@@ -896,21 +933,14 @@ namespace _8F.Services
 
                         if (!received)
                         {
+                            lock (_ackLock) { PortAck = false; }
                             RecordNoReply(PortName);
                             return false;
                         }
                     }
                     else
                     {
-                        System.DateTime dateTime = DateTime.Now;
-                        while (PortAck)
-                        {
-
-                            if ((DateTime.Now - dateTime).TotalMilliseconds > 500)
-                            {
-                                PortAck = false;
-                            }
-                        }
+                        WaitForAck(500);
                     }
 
                     if (string.IsNullOrEmpty(PortData))
@@ -984,8 +1014,7 @@ namespace _8F.Services
                     }
 
                     //this.port.ReadExisting();
-                    PortAck = true;
-                    PortData = "";                    
+                    BeginAckWait(1);
                     this.port.Write(data);
 
                     if (isFrombak)
@@ -1006,21 +1035,14 @@ namespace _8F.Services
 
                         if (!received)
                         {
+                            lock (_ackLock) { PortAck = false; }
                             RecordNoReply(PortName);
                             return false;
                         }
                     }
                     else
                     {
-                        System.DateTime dateTime = DateTime.Now;
-                        while (PortAck)
-                        {
-
-                            if ((DateTime.Now - dateTime).TotalMilliseconds > 500)
-                            {
-                                PortAck = false;
-                            }
-                        }
+                        WaitForAck(500);
                     }
                     
                     if (string.IsNullOrEmpty(PortData))
@@ -1116,32 +1138,19 @@ namespace _8F.Services
             {
                 if (CommunicationType == 0)
                 {
-                    if (port.IsOpen)
-                    {
-                        port.Close();
-                    }
-
                     if (!port.IsOpen)
                     {
                         OpenSerialPort();
                     }
 
-                    //this.port.ReadExisting();
-                    PortAck = true;
-                    PortData = "";
-                    System.DateTime dateTime = DateTime.Now;
+                    if (port.BytesToRead > 0)
+                    {
+                        port.DiscardInBuffer();
+                    }
+                    BeginAckWait(1);
                     this.port.Write(data);
 
-                    while (PortAck)
-                    {
-
-                        if ((DateTime.Now - dateTime).TotalMilliseconds > 200)
-                        {
-                            PortAck = false;
-                        }
-                    }
-
-                    if (string.IsNullOrEmpty(PortData))
+                    if (!WaitForAck(500))
                     {
                         RecordNoReply(PortName);
                         return false;
@@ -1213,19 +1222,16 @@ namespace _8F.Services
             {
                 if (CommunicationType == 0)
                 {
-                    if (port.IsOpen)
-                    {
-                        port.Close();
-                    }
-
                     if (!port.IsOpen)
                     {
                         OpenSerialPort();
                     }
-                    //this.port.ReadExisting();
-                    PortAck = true;
-                    PortData = "";
-                    System.DateTime dateTime = DateTime.Now;
+
+                    if (port.BytesToRead > 0)
+                    {
+                        port.DiscardInBuffer();
+                    }
+                    BeginAckWait(1);
 
                     ushort crc = ComputeCRC(data, 2);
 
@@ -1237,25 +1243,13 @@ namespace _8F.Services
 
                     this.port.Write(data, 0, data.Length);
 
-                    while (PortAck)
-                    {
-
-                        if ((DateTime.Now - dateTime).TotalMilliseconds > 200)
-                        {
-                            PortAck = false;
-                        }
-                    }
-
-                    if (string.IsNullOrEmpty(PortData) || PortData.Length < 2)
+                    if (!WaitForAck(500))
                     {
                         RecordNoReply(PortName);
                         return false;
                     }
 
-                    byte[] result = new byte[1];
-                    result[0] = Convert.ToByte(PortData[1]);
-
-                    if (result[0] == 21)
+                    if (PortData.Length >= 2 && Convert.ToByte(PortData[1]) == 21)
                     {
                         DeviceCOM.IsSystemBusy = true;
                         busyStamp = System.DateTime.Now;

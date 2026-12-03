@@ -459,6 +459,7 @@ namespace _8F
 
         public bool IsExiting { get; private set; }
         private static bool _hasShownPortErrorPopup;
+        private bool _isCoilErrorPopupOpen;
 
         public static bool IsExitOnNoResponseEnabled()
         {
@@ -1466,15 +1467,32 @@ namespace _8F
                 DeviceCOM.ERRCode = 0;
                 MessageBox.Show("Test failed, please reconfigure and rebalance the ECT Instrument.", "Error Information");
             }
-            else if (DeviceCOM.ERRCode == 26)
+            else if (DeviceCOM.ERRCode == 26 || DeviceCOM.ERRCode == 27 || DeviceCOM.ERRCode == 28)
             {
+                int err = DeviceCOM.ERRCode;
+                bool fromBalance = DeviceCOM.IsBalanceCoilError;
                 DeviceCOM.ERRCode = 0;
-                MessageBox.Show("Master coil is missing, please check the master coil connection.", "Error Information");
-            }
-            else if (DeviceCOM.ERRCode == 27)
-            {
-                DeviceCOM.ERRCode = 0;
-                MessageBox.Show("Test coil is missing, please check the test coil connection.", "Error Information");
+                DeviceCOM.IsBalanceCoilError = false;
+
+                if (fromBalance && !_isCoilErrorPopupOpen)
+                {
+                    string message = err switch
+                    {
+                        26 => "Master coil missing",
+                        27 => "Test coil missing",
+                        _ => "Master and Test coil missing"
+                    };
+
+                    _isCoilErrorPopupOpen = true;
+                    try
+                    {
+                        MessageBox.Show(this, message, "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+                    }
+                    finally
+                    {
+                        _isCoilErrorPopupOpen = false;
+                    }
+                }
             }
 
             try
