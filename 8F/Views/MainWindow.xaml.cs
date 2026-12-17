@@ -147,7 +147,6 @@ namespace _8F
         bool isThresholdSettingEnable = GetConfigBool("IsThresholdSettingEnable", true);
         bool isAutoEllipseEnabled = GetConfigBool("IsAutoEllipseEnable", true);
         bool isWriteConfigEnable = GetConfigBool("IsWriteConfigurationEnable", true);
-        bool isCopyChannel1ConfigEnable = GetConfigBool("IsCopyChannel1ConfigurationEnable", true);
 
         bool isBatchWiseLogEnable = GetConfigBool("IsBatchWiseLogEnable", true);
         bool isSerialNoLogEnable = GetConfigBool("IsSerialNumberLogEnable", true);
@@ -156,6 +155,7 @@ namespace _8F
         bool isTotalCountVisible = GetConfigBool("IsTotalCountVisible", true);
         bool isOkCountVisible = GetConfigBool("IsOkCountVisible", true);
         bool isNotOkCountVisible = GetConfigBool("IsNotOkCountVisible", true);
+        bool isDisplayOnlyEnable = GetConfigBool("IsDisplayOnlyEnable", false);
 
         public MainWindow()
         {
@@ -179,8 +179,10 @@ namespace _8F
 
             InitializeComponent();
 
+            DeviceCOM.IsDisplayOnlyEnable = isDisplayOnlyEnable;
+
             // UI Hides for Total Count, OK Count, and Not OK Count
-            if (!isTotalCountVisible)
+            if (!isDisplayOnlyEnable && !isTotalCountVisible)
             {
                 lblTCount.Visibility = Visibility.Collapsed;
                 lblTCount1.Visibility = Visibility.Collapsed;
@@ -191,7 +193,7 @@ namespace _8F
                 if (lblTCount2.Parent is FrameworkElement p2) p2.Visibility = Visibility.Collapsed;
             }
 
-            if (!isOkCountVisible)
+            if (!isDisplayOnlyEnable && !isOkCountVisible)
             {
                 lblOkCount.Visibility = Visibility.Collapsed;
                 lblOkCount1.Visibility = Visibility.Collapsed;
@@ -202,7 +204,7 @@ namespace _8F
                 if (lblOkCount2.Parent is FrameworkElement p2) p2.Visibility = Visibility.Collapsed;
             }
 
-            if (!isNotOkCountVisible)
+            if (!isDisplayOnlyEnable && !isNotOkCountVisible)
             {
                 lblNotOkCount.Visibility = Visibility.Collapsed;
                 lblNotOkCount1.Visibility = Visibility.Collapsed;
@@ -630,13 +632,7 @@ namespace _8F
                 if (isChangeConfigEnable) configList.Add(new MenuItemViewModel { Header = "Change Configuration", mainWindow = this });
                 if (isThresholdSettingEnable) configList.Add(new MenuItemViewModel { Header = "Threshold Setting", mainWindow = this });
                 if (isAutoEllipseEnabled) configList.Add(new MenuItemViewModel { Header = "Auto Ellipse", mainWindow = this });
-                if (isRenewConfig)
-                {
-                    configList.Add(new MenuItemViewModel { Header = "Operator Master", mainWindow = this });
-                    configList.Add(new MenuItemViewModel { Header = "Part Master", mainWindow = this });
-                }
                 if (isWriteConfigEnable) configList.Add(new MenuItemViewModel { Header = "Write Configuration", mainWindow = this });
-                if (isCopyChannel1ConfigEnable) configList.Add(new MenuItemViewModel { Header = "Copy Channel-1 Configuration", mainWindow = this });
 
                 menuList.Add(new MenuItemViewModel
                 {
@@ -1618,6 +1614,10 @@ namespace _8F
                 Canvas.SetLeft(cnBr8, seqLength / 2);
                 Canvas.SetTop(cnBr8, seqLength / 2);
                 Canvas.SetTop(D8, seqLength - 25);
+                foreach (var lb in new[] { LockD1, LockD2, LockD3, LockD4, LockD5, LockD6, LockD7, LockD8 })
+                {
+                    Canvas.SetTop(lb, seqLength - 25);
+                }
 
                 for (int i = 10; i < seqLength; i = i + 10)
                 {
@@ -2088,6 +2088,8 @@ namespace _8F
                                     br8.IsEnabled = false;
                                 }
                             }
+
+                            RefreshLockIndicators();
                         }
 
                         if (ChangeType == 0 && graphData.Id <= FrequencyNo)
@@ -2316,6 +2318,23 @@ namespace _8F
 
         public int GetSelectedChannelNumber() => GetSelectedChannelIndex() + 1;
 
+        public void RefreshLockIndicators()
+        {
+            var selectedCh = DeviceCOM.channelDatas?.FirstOrDefault(c => c.IsSeleted);
+            if (selectedCh?.graphDatas == null) return;
+
+            Border?[] lockBorders = { LockD1, LockD2, LockD3, LockD4, LockD5, LockD6, LockD7, LockD8 };
+            foreach (var graphData in selectedCh.graphDatas)
+            {
+                if (graphData.Id >= 1 && graphData.Id <= lockBorders.Length && lockBorders[graphData.Id - 1] is Border lockBorder)
+                {
+                    bool isLocked = graphData.isEnable && graphData.Id <= FrequencyNo &&
+                        (graphData.isLocked || graphData.ellipses.Any(e => e.isLocked));
+                    lockBorder.Visibility = isLocked ? Visibility.Visible : Visibility.Collapsed;
+                }
+            }
+        }
+
         private void Ellipse_MouseLeftButtonDown(object sender, MouseButtonEventArgs e)
         {
             if (!AppServices.AuthService.Can(Permission.EditSettings))
@@ -2331,7 +2350,10 @@ namespace _8F
             if (_draggedChannelIdx >= 0 && _draggedChannelIdx < DeviceCOM.channelDatas.Count &&
                 FreqId >= 1 && FreqId <= DeviceCOM.channelDatas[_draggedChannelIdx].graphDatas.Count)
             {
-                var ell = DeviceCOM.channelDatas[_draggedChannelIdx].graphDatas[FreqId - 1].ellipses[0];
+                var g = DeviceCOM.channelDatas[_draggedChannelIdx].graphDatas[FreqId - 1];
+                var ell = g.ellipses[0];
+                if (g.isLocked || ell.isLocked)
+                    return;
                 _dragStartCenter = new Point(ell.ex, ell.ey);
             }
 
@@ -2346,6 +2368,7 @@ namespace _8F
 
         private void Ellipse_MouseLeftButtonUp(object sender, MouseButtonEventArgs e)
         {
+            if (!isDragging) return;
             isDragging = false;
             (sender as UIElement)?.ReleaseMouseCapture();
             dragTransform = null;

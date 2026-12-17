@@ -60,9 +60,14 @@
             </Grid>
             <Separator VerticalAlignment="Top" Grid.Row="4" Grid.Column="0"/>
 
-            <Border Width="250" Name="btnConfigSave" MouseDown="btnConfigSave_Click" Margin="1" Background="#305371" Grid.Column="0" Grid.Row="5" BorderBrush="#FF000000" BorderThickness="1" CornerRadius="10">
-                <Label Foreground="White" FontSize="22" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Content="Save Config" ></Label>
-            </Border>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Column="0" Grid.Row="5">
+                <Border Width="220" Height="48" Name="btnConfigSave" MouseDown="btnConfigSave_Click" Margin="0,0,16,0" Background="#305371" BorderBrush="#FF000000" BorderThickness="1" CornerRadius="10" Cursor="Hand">
+                    <Label Foreground="White" FontSize="22" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Content="Save Config" ></Label>
+                </Border>
+                <Border Width="160" Height="48" Name="btnLockAll" MouseDown="btnLockAll_Click" Background="#305371" BorderBrush="#FF000000" BorderThickness="1" CornerRadius="10" Cursor="Hand">
+                    <Label Foreground="White" FontSize="22" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Content="{Binding LockAllLabel}" ></Label>
+                </Border>
+            </StackPanel>
 
             <Label Content="" FontSize="12" HorizontalAlignment="Center" VerticalAlignment="Top" Name="lblMsg" Grid.Row="6" Grid.Column="0"></Label>
 

@@ -175,6 +175,7 @@ namespace _8F.Services
                 targetGraph.ex = sourceGraph.ex;
                 targetGraph.ey = sourceGraph.ey;
                 targetGraph.angel = sourceGraph.angel;
+                targetGraph.isLocked = sourceGraph.isLocked;
 
                 targetGraph.height_O = sourceGraph.height_O;
                 targetGraph.width_O = sourceGraph.width_O;
@@ -191,7 +192,8 @@ namespace _8F.Services
                         width = e.width,
                         ex = e.ex,
                         ey = e.ey,
-                        angel = e.angel
+                        angel = e.angel,
+                        isLocked = e.isLocked
                     }).ToList();
                 }
             }

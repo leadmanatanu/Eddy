@@ -76,9 +76,7 @@ d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\LoginDialog.baml
 d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\MakeEllipseSelection.baml
 d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\ModbusTestPanel.baml
 d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\OpenSourceSelectionDialog.baml
-d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\OperatorMaster.baml
 d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\PartConfigReNew.baml
-d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\PartFamilyMaster.baml
 d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\RemoteShutdownCountdownWindow.baml
 d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\SaveProfileDialog.baml
 d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\AutoEllipse.g.cs
@@ -97,10 +95,8 @@ d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\MainWindow.g.cs
 d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\MakeEllipseSelection.g.cs
 d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\ModbusTestPanel.g.cs
 d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\OpenSourceSelectionDialog.g.cs
-d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\OperatorMaster.g.cs
 d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\PartConfig.g.cs
 d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\PartConfigReNew.g.cs
-d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\PartFamilyMaster.g.cs
 d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\RemoteShutdownCountdownWindow.g.cs
 d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\RenewBatchWiseLog.g.cs
 d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\Report.g.cs
@@ -125,7 +121,6 @@ d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.GeneratedMSBuildEditorConfig.e
 d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.AssemblyInfoInputs.cache
 d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.AssemblyInfo.cs
 d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.csproj.CoreCompileInputs.cache
-d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.sourcelink.json
 d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.csproj.Up2Date
 d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.dll
 d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.pdb

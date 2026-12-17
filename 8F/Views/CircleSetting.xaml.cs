@@ -58,6 +58,11 @@ namespace _8F
             lblMsg.Content = ViewModel.StatusMessage;
         }
 
+        private void btnLockAll_Click(object sender, RoutedEventArgs e)
+        {
+            ViewModel.ToggleLockAllCommand.Execute(null);
+        }
+
         private void Button_Click(object sender, RoutedEventArgs e)
         {
             ViewModel.CloseCommand.Execute(null);

@@ -47,15 +47,20 @@ namespace _8F.ViewModels
         private DispatcherTimer _clearLabelTimer = new();
 
         public ICommand SaveConfigCommand { get; }
+        public ICommand ToggleLockAllCommand { get; }
         public ICommand AddNewCommand { get; }
         public ICommand DeleteSelectedCommand { get; }
         public ICommand CloseCommand { get; }
+
+        private bool AllLocked => Ellipses.Count > 0 && Ellipses.Any(e => e.IsLocked);
+        public string LockAllLabel => AllLocked ? "Unlock All" : "Lock All";
 
         public CircleSettingViewModel(string selectChannel)
         {
             _selectChannel = selectChannel;
 
             SaveConfigCommand = new RelayCommand(ExecuteSaveConfig);
+            ToggleLockAllCommand = new RelayCommand(ExecuteToggleLockAll);
             AddNewCommand = new RelayCommand(ExecuteAddNew);
             DeleteSelectedCommand = new RelayCommand(ExecuteDeleteSelected);
             CloseCommand = new RelayCommand(ExecuteClose);
@@ -85,11 +90,45 @@ namespace _8F.ViewModels
                         ex = ell.ex,
                         ey = ell.ey,
                         angel = ell.angel,
+                        IsLocked = ell.isLocked,
                         ColorName = MyColor.GetColorName(colorIndex++).ToString()
                     };
                     Ellipses.Add(dto);
                 }
             }
+            OnPropertyChanged(nameof(LockAllLabel));
+        }
+
+        private void ExecuteToggleLockAll()
+        {
+            bool newLockState = !AllLocked;
+            foreach (var ell in Ellipses)
+            {
+                ell.IsLocked = newLockState;
+            }
+
+            var selectedDevice = DeviceCOM.channelDatas?.FirstOrDefault(c => c.IsSeleted);
+            if (selectedDevice?.graphDatas != null)
+            {
+                foreach (var channel in selectedDevice.graphDatas)
+                {
+                    channel.isLocked = newLockState;
+                    if (channel.ellipses != null)
+                    {
+                        foreach (var ell in channel.ellipses)
+                        {
+                            ell.isLocked = newLockState;
+                        }
+                    }
+                }
+            }
+
+            if (OwnerWindow is MainWindow mw)
+            {
+                mw.RefreshLockIndicators();
+            }
+
+            OnPropertyChanged(nameof(LockAllLabel));
         }
 
         private void ExecuteSaveConfig()
@@ -167,7 +206,8 @@ namespace _8F.ViewModels
                         width = item.width,
                         ex = item.ex,
                         ey = item.ey,
-                        angel = item.angel
+                        angel = item.angel,
+                        isLocked = item.IsLocked
                     };
 
                     graph.ellipses.Add(el);
@@ -192,6 +232,11 @@ namespace _8F.ViewModels
                     graph.ex = primary.ex;
                     graph.ey = primary.ey;
                     graph.angel = primary.angel;
+                    graph.isLocked = primary.isLocked;
+                }
+                else
+                {
+                    graph.isLocked = false;
                 }
 
                 ellipseWrite.FD.Add(freq);

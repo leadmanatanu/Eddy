@@ -27,6 +27,7 @@ namespace _8F.Models
         public double ex = 0;
         public double ey = 0;
         public double angel = 0;
+        public bool isLocked = false;
 
         public bool IsValid() => height >= 0 && width >= 0 && !double.IsNaN(ex) && !double.IsNaN(ey);
 

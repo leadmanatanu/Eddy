@@ -1,5 +1,4 @@
 using Newtonsoft.Json;
-using Npgsql;
 using System;
 using System.Collections.Generic;
 using System.Diagnostics.Eventing.Reader;
@@ -25,9 +24,6 @@ namespace _8F
     public partial class PartConfigReNew : Window
     {
         public bool IsSaved = false;
-        List<Operator> operators = new();
-        List<PartFamily> partFamilies = new();
-        List<PartMaster> parts = new();
         public DeviceCOM? portCOM;
 
         public PartConfigReNew()
@@ -38,9 +34,6 @@ namespace _8F
             {
                 DeviceCOM.part = new Part();
             }
-            LoadOperators();
-            LoadPartFamilies();
-            LoadParts();
 
             BindUI();
         }
@@ -137,15 +130,6 @@ namespace _8F
                 validationMsg.Add("Please enter machine number!");
             }
 
-            if (ddlPartFamily.SelectedItem == null)
-            {
-                validationMsg.Add("Please select part family!");
-            }
-            if (ddlPartNumber.SelectedItem == null)
-            {
-                validationMsg.Add("Please select part number!");
-            }
-
             return validationMsg;
         }
 
@@ -161,32 +145,9 @@ namespace _8F
             e.Handled = regex.IsMatch(e.Text);
         }
 
-        private void ddlPartFamily_SelectionChanged(object sender, SelectionChangedEventArgs e)
-        {
-            if (ddlPartFamily.SelectedItem == null)
-                return;
-
-            string selectedFamily = ddlPartFamily.SelectedItem?.ToString() ?? string.Empty;
-
-            int familyId = partFamilies
-                .First(x => x.FamilyName == selectedFamily)
-                .Id;
-
-            ddlPartNumber.ItemsSource = parts
-                .Where(x => x.PartFamilyId == familyId)
-                .Select(x => x.PartNumber)
-                .ToList();
-        }
-
         private void BindUI()
         {
-            ddlPartFamily.ItemsSource = partFamilies
-                .Select(x => x.FamilyName)
-                .ToList();
-
             ddlShift.ItemsSource = new List<string> { "I", "II", "III" };
-
-            ddlOperator.ItemsSource = operators.Select(x => x.OperatorName).ToList();
 
             txtProductionOrder.Text = DeviceCOM.part?.ProductionOrder;
             txtMachineNumber.Text = DeviceCOM.part?.MachineNumber;
@@ -196,92 +157,6 @@ namespace _8F
             ddlPartNumber.Text = DeviceCOM.part?.PartNumber;
 
             ddlOperator.Text = DeviceCOM.part?.CheckedBy;
-        }
-
-        private void LoadOperators()
-        {
-            operators = new List<Operator>();
-
-            using (var con = new NpgsqlConnection(
-                System.Configuration.ConfigurationManager.AppSettings["ConnectionString"]))
-            {
-                con.Open();
-
-                string query = "SELECT \"OperatorName\" FROM \"Operators\" WHERE \"IsActive\" = true";
-
-                using (var cmd = new NpgsqlCommand(query, con))
-                using (var reader = cmd.ExecuteReader())
-                {
-                    while (reader.Read())
-                    {
-                        operators.Add(new Operator
-                        {
-                            OperatorName = reader.GetString(0)
-                        });
-                    }
-                }
-            }
-        }
-
-        private void LoadParts()
-        {
-            parts = new List<PartMaster>();
-
-            using (var con = new NpgsqlConnection(
-                System.Configuration.ConfigurationManager.AppSettings["ConnectionString"]))
-            {
-                con.Open();
-
-                string query =
-                    "SELECT \"Id\", \"PartFamilyId\", \"PartNumber\" " +
-                    "FROM \"Parts\" " +
-                    "WHERE \"IsActive\" = true";
-
-                using (var cmd = new NpgsqlCommand(query, con))
-                using (var reader = cmd.ExecuteReader())
-                {
-                    while (reader.Read())
-                    {
-                        parts.Add(new PartMaster
-                        {
-                            Id = reader.GetInt32(0),
-                            PartFamilyId = reader.GetInt32(1),
-                            PartNumber = reader.GetString(2),
-                            IsActive = true
-                        });
-                    }
-                }
-            }
-        }
-
-        private void LoadPartFamilies()
-        {
-            partFamilies = new List<PartFamily>();
-
-            using (var con = new NpgsqlConnection(
-                System.Configuration.ConfigurationManager.AppSettings["ConnectionString"]))
-            {
-                con.Open();
-
-                string query =
-                    "SELECT \"Id\", \"FamilyName\" " +
-                    "FROM \"PartFamilies\" " +
-                    "WHERE \"IsActive\" = true";
-
-                using (var cmd = new NpgsqlCommand(query, con))
-                using (var reader = cmd.ExecuteReader())
-                {
-                    while (reader.Read())
-                    {
-                        partFamilies.Add(new PartFamily
-                        {
-                            Id = reader.GetInt32(0),
-                            FamilyName = reader.GetString(1),
-                            IsActive = true
-                        });
-                    }
-                }
-            }
         }
     }
 }

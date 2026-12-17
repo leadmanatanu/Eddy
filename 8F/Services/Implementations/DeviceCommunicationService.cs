@@ -115,6 +115,7 @@ namespace _8F.Services
         private static Exception? _lastOpenException;
         public static string Code = string.Empty;
         public static bool IsJSON = false;
+        public static bool IsDisplayOnlyEnable = bool.TryParse(System.Configuration.ConfigurationManager.AppSettings["IsDisplayOnlyEnable"], out bool displayOnly) && displayOnly;
         public static bool IsLogRequiredOnBalance = false;
         public static bool IsAutoEllipseActive = false;
         public static volatile bool IsClosing = false;
@@ -616,6 +617,9 @@ namespace _8F.Services
 
         public void WriteLog(int ChId, bool Result, DateTime TimeStamp, Response res)
         {
+            if (IsDisplayOnlyEnable)
+                return;
+
             try
             {
                 if (res?.FD == null)

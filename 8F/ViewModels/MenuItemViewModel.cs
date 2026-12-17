@@ -46,9 +46,6 @@ namespace _8F.ViewModels
             "Change Configuration",
             "Threshold Setting",
             "Auto Ellipse",
-            "Operator Master",
-            "Part Master",
-            "Copy Channel-1 Configuration",
             "Batch Wise Log",
             "Serial Number Log"
         };
@@ -176,16 +173,6 @@ namespace _8F.ViewModels
                         };
                         autoEllipsePop.ShowDialog();
                     }
-                    else if (Header == "Part Master")
-                    {
-                        PartFamilyMaster partMaster = new PartFamilyMaster();
-                        partMaster.ShowDialog();
-                    }
-                    else if (Header == "Operator Master")
-                    {
-                        OperatorMaster operatorMaster = new OperatorMaster();
-                        operatorMaster.ShowDialog();
-                    }
                     else if (Header == "Write Configuration")
                     {
                         try
@@ -212,63 +199,6 @@ namespace _8F.ViewModels
                         {
                             MessageBox.Show("Error while writing the configuration!!!!", "Information");
                         }
-                    }
-                    else if (Header == "Copy Channel-1 Configuration")
-                    {
-                        var snapBefore = ConfigSnapshotService.TakeSnapshot();
-                        var chNo1 = DeviceCOM.channelDatas.FirstOrDefault(c => c.Id == 1);
-                        foreach (var ch in DeviceCOM.channelDatas)
-                        {
-                            if (ch.Id <= mainWindow.chNo && ch.Id != 1)
-                            {
-                                foreach (var item in ch.graphDatas)
-                                {
-                                    var freq = chNo1?.graphDatas.FirstOrDefault(g => g.Id == item.Id);
-                                    if (freq != null)
-                                    {
-                                        item.freq = freq.freq;
-                                        item.gain = freq.gain;
-                                        item.phase = freq.phase;
-                                        item.height = freq.height;
-                                        item.width = freq.width;
-                                        item.ex = freq.ex;
-                                        item.ey = freq.ey;
-                                        item.angel = freq.angel;
-                                        item.height_O = freq.height_O;
-                                        item.width_O = freq.width_O;
-                                        item.ex_O = freq.ex_O;
-                                        item.ey_O = freq.ey_O;
-                                        item.angel_O = freq.angel_O;
-                                        item.isEnable = freq.isEnable;
-                                        if (freq.ellipses != null)
-                                        {
-                                            item.ellipses = freq.ellipses.Select(e => new Ellips
-                                            {
-                                                Id = e.Id,
-                                                height = e.height,
-                                                width = e.width,
-                                                ex = e.ex,
-                                                ey = e.ey,
-                                                angel = e.angel
-                                            }).ToList();
-                                        }
-                                    }
-                                }
-                            }
-                        }
-                        var rat = mainWindow.ImplementChanges(0);
-                        var msg = "Channel-1 Configuration copied to others successfully!!";
-                        if (!rat && mainWindow.portCOM != null)
-                        {
-                            if (MainWindow.IsExitOnNoResponseEnabled())
-                            {
-                                mainWindow.ExitDueToNoResponse();
-                                return;
-                            }
-                            msg = "No response from the system, please reboot the ECT Instrument";
-                        }
-                        MessageBox.Show(msg, "Information");
-
                     }
                     else if (Header == "Data Log")
                     {

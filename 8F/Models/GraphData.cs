@@ -39,6 +39,7 @@ namespace _8F.Models
         public double ex = 30;
         public double ey = 30;
         public double angel = 30;
+        public bool isLocked = false;
         public List<Ellips> ellipses = new List<Ellips>();
 
         public double height_O = DeviceCOM.DefaultHeight_O;

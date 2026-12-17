@@ -26,6 +26,7 @@ namespace _8F.Models
         public double ex { get; set; }
         public double ey { get; set; }
         public double angel { get; set; }
+        public bool IsLocked { get; set; }
         public string ColorName { get; set; } = string.Empty;
         public string ChannelName { get; set; } = string.Empty;
     }

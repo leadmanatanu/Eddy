@@ -64,6 +64,9 @@ namespace _8F.Services
        
         public async Task<bool> InsertLogAsync(InspectionLog log)
         {
+            if (DeviceCOM.IsDisplayOnlyEnable)
+                return false;
+
             const string sql = @"
                 INSERT INTO public.""Logs"" (
                     ""SerialNumber"", ""BatchId"", ""OperatorName"", ""InspectionTimestamp"",
@@ -543,8 +546,10 @@ namespace _8F.Services
                     ""WidthO"" numeric,
                     ""ExO"" numeric,
                     ""EyO"" numeric,
-                    ""AngelO"" numeric
+                    ""AngelO"" numeric,
+                    ""IsLocked"" boolean NOT NULL DEFAULT false
                 );
+                ALTER TABLE public.""ConfigFrequencies"" ADD COLUMN IF NOT EXISTS ""IsLocked"" boolean NOT NULL DEFAULT false;
 
                 CREATE TABLE IF NOT EXISTS public.""ConfigEllipses"" (
                     ""Id"" integer NOT NULL GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
@@ -554,8 +559,10 @@ namespace _8F.Services
                     ""Width"" numeric,
                     ""Ex"" numeric,
                     ""Ey"" numeric,
-                    ""Angel"" numeric
-                );";
+                    ""Angel"" numeric,
+                    ""IsLocked"" boolean NOT NULL DEFAULT false
+                );
+                ALTER TABLE public.""ConfigEllipses"" ADD COLUMN IF NOT EXISTS ""IsLocked"" boolean NOT NULL DEFAULT false;";
 
             try
             {
@@ -746,11 +753,11 @@ namespace _8F.Services
                         INSERT INTO public.""ConfigFrequencies"" (
                             ""ConfigChannelId"", ""FrequencyNumber"", ""Name"", ""Freq"", ""Gain"", ""Phase"", ""IsEnable"",
                             ""Strength"", ""PostGain"", ""Height"", ""Width"", ""Ex"", ""Ey"", ""Angel"",
-                            ""HeightO"", ""WidthO"", ""ExO"", ""EyO"", ""AngelO""
+                            ""HeightO"", ""WidthO"", ""ExO"", ""EyO"", ""AngelO"", ""IsLocked""
                         ) VALUES (
                             @ConfigChannelId, @FrequencyNumber, @Name, @Freq, @Gain, @Phase, @IsEnable,
                             @Strength, @PostGain, @Height, @Width, @Ex, @Ey, @Angel,
-                            @HeightO, @WidthO, @ExO, @EyO, @AngelO
+                            @HeightO, @WidthO, @ExO, @EyO, @AngelO, @IsLocked
                         ) RETURNING ""Id"";";
 
                     await using var cmdFreq = new NpgsqlCommand(sqlFreq, conn, tx);
@@ -775,6 +782,7 @@ namespace _8F.Services
                     cmdFreq.Parameters.AddWithValue("@ExO", graph.ex_O);
                     cmdFreq.Parameters.AddWithValue("@EyO", graph.ey_O);
                     cmdFreq.Parameters.AddWithValue("@AngelO", graph.angel_O);
+                    cmdFreq.Parameters.AddWithValue("@IsLocked", graph.isLocked);
 
                     int freqDbId = Convert.ToInt32(await cmdFreq.ExecuteScalarAsync());
 
@@ -784,9 +792,9 @@ namespace _8F.Services
                     {
                         const string sqlEll = @"
                             INSERT INTO public.""ConfigEllipses"" (
-                                ""ConfigFrequencyId"", ""EllipseIndex"", ""Height"", ""Width"", ""Ex"", ""Ey"", ""Angel""
+                                ""ConfigFrequencyId"", ""EllipseIndex"", ""Height"", ""Width"", ""Ex"", ""Ey"", ""Angel"", ""IsLocked""
                             ) VALUES (
-                                @ConfigFrequencyId, @EllipseIndex, @Height, @Width, @Ex, @Ey, @Angel
+                                @ConfigFrequencyId, @EllipseIndex, @Height, @Width, @Ex, @Ey, @Angel, @IsLocked
                             );";
 
                         await using var cmdEll = new NpgsqlCommand(sqlEll, conn, tx);
@@ -797,6 +805,7 @@ namespace _8F.Services
                         cmdEll.Parameters.AddWithValue("@Ex", ell.ex);
                         cmdEll.Parameters.AddWithValue("@Ey", ell.ey);
                         cmdEll.Parameters.AddWithValue("@Angel", ell.angel);
+                        cmdEll.Parameters.AddWithValue("@IsLocked", ell.isLocked);
 
                         await cmdEll.ExecuteNonQueryAsync();
                     }
@@ -859,7 +868,7 @@ namespace _8F.Services
                 const string sqlFreqs = @"
                     SELECT ""Id"", ""FrequencyNumber"", ""Name"", ""Freq"", ""Gain"", ""Phase"", ""IsEnable"",
                            ""Strength"", ""PostGain"", ""Height"", ""Width"", ""Ex"", ""Ey"", ""Angel"",
-                           ""HeightO"", ""WidthO"", ""ExO"", ""EyO"", ""AngelO""
+                           ""HeightO"", ""WidthO"", ""ExO"", ""EyO"", ""AngelO"", ""IsLocked""
                     FROM public.""ConfigFrequencies""
                     WHERE ""ConfigChannelId"" = @ConfigChannelId
                     ORDER BY ""FrequencyNumber"";";
@@ -892,6 +901,7 @@ namespace _8F.Services
                         ex_O = readerFreqs.IsDBNull(16) ? 0 : Convert.ToDouble(readerFreqs.GetDecimal(16)),
                         ey_O = readerFreqs.IsDBNull(17) ? 0 : Convert.ToDouble(readerFreqs.GetDecimal(17)),
                         angel_O = readerFreqs.IsDBNull(18) ? 0 : Convert.ToDouble(readerFreqs.GetDecimal(18)),
+                        isLocked = !readerFreqs.IsDBNull(19) && readerFreqs.GetBoolean(19),
                         ellipses = new List<Ellips>()
                     };
                     freqRows.Add((freqDbId, g));
@@ -901,7 +911,7 @@ namespace _8F.Services
                 foreach (var fRow in freqRows)
                 {
                     const string sqlElls = @"
-                        SELECT ""EllipseIndex"", ""Height"", ""Width"", ""Ex"", ""Ey"", ""Angel""
+                        SELECT ""EllipseIndex"", ""Height"", ""Width"", ""Ex"", ""Ey"", ""Angel"", ""IsLocked""
                         FROM public.""ConfigEllipses""
                         WHERE ""ConfigFrequencyId"" = @ConfigFrequencyId
                         ORDER BY ""EllipseIndex"";";
@@ -919,7 +929,8 @@ namespace _8F.Services
                             width = readerElls.IsDBNull(2) ? 0 : Convert.ToDouble(readerElls.GetDecimal(2)),
                             ex = readerElls.IsDBNull(3) ? 0 : Convert.ToDouble(readerElls.GetDecimal(3)),
                             ey = readerElls.IsDBNull(4) ? 0 : Convert.ToDouble(readerElls.GetDecimal(4)),
-                            angel = readerElls.IsDBNull(5) ? 0 : Convert.ToDouble(readerElls.GetDecimal(5))
+                            angel = readerElls.IsDBNull(5) ? 0 : Convert.ToDouble(readerElls.GetDecimal(5)),
+                            isLocked = !readerElls.IsDBNull(6) && readerElls.GetBoolean(6)
                         };
                         fRow.Graph.ellipses.Add(ell);
                     }

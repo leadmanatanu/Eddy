@@ -182,11 +182,11 @@ namespace _8F.ViewModels
                             data[startB + 3] = (byte)((Convert.ToUInt32(kvp.F) >> 16) & 0xFF);
                             data[startB + 4] = (byte)((Convert.ToUInt32(kvp.F) >> 24) & 0xFF);
 
-                            data[startB + 5] = (byte)(Convert.ToUInt16(kvp.G * 10) & 0xFF);
-                            data[startB + 6] = (byte)((Convert.ToUInt16(kvp.G * 10) >> 8) & 0xFF);
+                            data[startB + 5] = (byte)(kvp.G & 0xFF);
+                            data[startB + 6] = (byte)((kvp.G >> 8) & 0xFF);
 
-                            data[startB + 7] = (byte)(Convert.ToUInt16(kvp.P * 10) & 0xFF);
-                            data[startB + 8] = (byte)((Convert.ToUInt16(kvp.P * 10) >> 8) & 0xFF);
+                            data[startB + 7] = (byte)(kvp.P & 0xFF);
+                            data[startB + 8] = (byte)((kvp.P >> 8) & 0xFF);
 
                             data[startB + 9] = Convert.ToByte(kvp.E);
                             startB += 10;
