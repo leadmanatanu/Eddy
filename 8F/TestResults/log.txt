@@ -598,3 +598,6 @@
 [2026-11-16 10:42:10] [DECIMAL-COMMA-TEST] PASS: de-DE culture produced 1 rows with exactly 20 columns and '.' decimal points.
 [2026-11-16 10:43:32] [DECIMAL-COMMA-TEST] PASS: de-DE culture produced 1 rows with exactly 20 columns and '.' decimal points.
 [2026-11-16 10:43:32] [CORRUPT-JSON-TEST] PASS: LastError contains: 'Invalid character after parsing property name. Expected ':' but got: }. Path 'Channels[0].Id', line 1, position 35.'
+[2026-12-18 10:49:07] [CS-12] PASS: Operator role permissions strictly verified. Save, Save As, Open, Import, Delete barred for Operator.
+[2026-12-18 10:49:15] [CS-02] PASS: Both channels and system configuration restored from file with distinct values.
+[2026-12-18 10:49:30] [CS-08] PASS: In 1-channel mode, Channel 2 is skipped with notice, and Channel 1 loads into Channel 1.

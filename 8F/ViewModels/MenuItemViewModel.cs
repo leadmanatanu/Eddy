@@ -53,6 +53,7 @@ namespace _8F.ViewModels
         private readonly ICommand _command;
         private static bool _isFileOpBusy;
         public static bool IsFileOpInProgress => _isFileOpBusy;
+        public static bool IsFileOpBusy => _isFileOpBusy;
 
         public MenuItemViewModel()
         {
