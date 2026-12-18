@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Configuration;
 using System.Threading.Tasks;
 using System.Windows;
@@ -20,7 +20,7 @@ namespace _8F.Views
             InitializeComponent();
             _authService = authService ?? throw new ArgumentNullException(nameof(authService));
 
-            string? maxAttemptsStr = ConfigurationManager.AppSettings["MaxLoginAttempts"];
+            string? maxAttemptsStr = AppSettingsProvider.Get("MaxLoginAttempts");
             _maxAttempts = int.TryParse(maxAttemptsStr, out int val) && val > 0 ? val : 3;
 
             Loaded += (s, e) => txtPassword.Focus();

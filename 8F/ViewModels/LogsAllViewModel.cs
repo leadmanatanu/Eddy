@@ -1,4 +1,4 @@
-using Npgsql;
+﻿using Npgsql;
 using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
@@ -65,7 +65,7 @@ namespace _8F.ViewModels
             try
             {
                 Logs.Clear();
-                string connectionString = System.Configuration.ConfigurationManager.AppSettings["ConnectionString"] ?? string.Empty;
+                string connectionString = AppSettingsProvider.Get("ConnectionString") ?? string.Empty;
 
                 using (var con = new NpgsqlConnection(connectionString))
                 {

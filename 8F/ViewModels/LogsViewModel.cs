@@ -1,4 +1,4 @@
-using Npgsql;
+﻿using Npgsql;
 using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
@@ -37,7 +37,7 @@ namespace _8F.ViewModels
             set => SetProperty(ref _logs, value);
         }
 
-        public bool IsReNewConfig => Convert.ToBoolean(System.Configuration.ConfigurationManager.AppSettings["isrenewconfig"]);
+        public bool IsReNewConfig => Convert.ToBoolean(AppSettingsProvider.Get("isrenewconfig"));
         public string BatchCaption => IsReNewConfig ? "Shift" : "Batch Name";
 
         public Action? CloseAction { get; set; }
@@ -61,7 +61,7 @@ namespace _8F.ViewModels
             try
             {
                 Logs.Clear();
-                string connectionString = System.Configuration.ConfigurationManager.AppSettings["ConnectionString"] ?? string.Empty;
+                string connectionString = AppSettingsProvider.Get("ConnectionString") ?? string.Empty;
 
                 using (var con = new NpgsqlConnection(connectionString))
                 {

@@ -1,4 +1,4 @@
-using Newtonsoft.Json;
+﻿using Newtonsoft.Json;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -64,7 +64,7 @@ namespace _8F.ViewModels
 
         public FreqViewModel()
         {
-            IsTxStrengthEnabled = Convert.ToBoolean(System.Configuration.ConfigurationManager.AppSettings["IsTxStrengthEnable"]);
+            IsTxStrengthEnabled = Convert.ToBoolean(AppSettingsProvider.Get("IsTxStrengthEnable"));
 
             SaveConfigCommand = new RelayCommand(ExecuteSaveConfig);
             CloseCommand = new RelayCommand(ExecuteClose);
@@ -157,7 +157,7 @@ namespace _8F.ViewModels
                     }
 
                     var rat = false;
-                    var isJson = Convert.ToBoolean(System.Configuration.ConfigurationManager.AppSettings["IsJSON"]);
+                    var isJson = Convert.ToBoolean(AppSettingsProvider.Get("IsJSON"));
 
                     if (isJson)
                     {

@@ -1,4 +1,4 @@
-using _8F.Auth;
+﻿using _8F.Auth;
 using Newtonsoft.Json;
 using System;
 using System.Collections.Generic;
@@ -243,7 +243,7 @@ namespace _8F.ViewModels
             }
 
             var rat = false;
-            var isJson = Convert.ToBoolean(System.Configuration.ConfigurationManager.AppSettings["IsJSON"]);
+            var isJson = Convert.ToBoolean(AppSettingsProvider.Get("IsJSON"));
 
             if (isJson)
             {

@@ -1,4 +1,4 @@
-using Newtonsoft.Json;
+﻿using Newtonsoft.Json;
 using Npgsql;
 using QuestPDF.Fluent;
 using QuestPDF.Helpers;
@@ -22,7 +22,7 @@ namespace _8F
         public List<LogData> listOfLog = new();
 
         private bool IsReNewConfig =>
-            Convert.ToBoolean(System.Configuration.ConfigurationManager.AppSettings["isrenewconfig"]);
+            Convert.ToBoolean(AppSettingsProvider.Get("isrenewconfig"));
 
         private string BatchCaption => IsReNewConfig ? "Shift" : "Batch Name";
 
@@ -41,7 +41,7 @@ namespace _8F
 
         private static bool GetConfigBool(string key, bool defaultValue = true)
         {
-            string? val = System.Configuration.ConfigurationManager.AppSettings[key];
+            string? val = AppSettingsProvider.Get(key);
             if (string.IsNullOrWhiteSpace(val)) return defaultValue;
             return bool.TryParse(val, out bool result) ? result : defaultValue;
         }
@@ -521,7 +521,7 @@ namespace _8F
             List<BatchDetail> list = new List<BatchDetail>();
 
             using (var con = new NpgsqlConnection(
-                System.Configuration.ConfigurationManager.AppSettings["ConnectionString"]))
+                AppSettingsProvider.Get("ConnectionString")))
             {
                 con.Open();
 

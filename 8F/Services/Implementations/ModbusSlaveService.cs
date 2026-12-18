@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Concurrent;
 using System.Collections.Generic;
 using System.Diagnostics;
@@ -118,7 +118,7 @@ namespace _8F.Services.Implementations
         #region Configuration Resolution
         public static (int ValidatedCount, string? ErrorMessage) ResolveChannelCount()
         {
-            string? raw = System.Configuration.ConfigurationManager.AppSettings["Channel"];
+            string? raw = AppSettingsProvider.Get("Channel");
             if (string.IsNullOrWhiteSpace(raw))
             {
                 return (DefaultChannelCount, "App.config 'Channel' key is missing or empty. Safe default of 1 channel applied.");
@@ -139,19 +139,19 @@ namespace _8F.Services.Implementations
 
         private static string ResolveSetting(string key, string defaultValue)
         {
-            string? val = System.Configuration.ConfigurationManager.AppSettings[key];
+            string? val = AppSettingsProvider.Get(key);
             return !string.IsNullOrWhiteSpace(val) ? val.Trim() : defaultValue;
         }
 
         private static bool ResolveBoolSetting(string key, bool defaultValue)
         {
-            string? val = System.Configuration.ConfigurationManager.AppSettings[key];
+            string? val = AppSettingsProvider.Get(key);
             return !string.IsNullOrWhiteSpace(val) && bool.TryParse(val.Trim(), out bool b) ? b : defaultValue;
         }
 
         private static int ResolveIntSetting(string key, int defaultValue)
         {
-            string? val = System.Configuration.ConfigurationManager.AppSettings[key];
+            string? val = AppSettingsProvider.Get(key);
             return !string.IsNullOrWhiteSpace(val) && int.TryParse(val.Trim(), out int i) ? i : defaultValue;
         }
         #endregion
@@ -241,7 +241,7 @@ namespace _8F.Services.Implementations
                 }
                 else
                 {
-                    string rawConfig = System.Configuration.ConfigurationManager.AppSettings["Channel"] ?? "(null)";
+                    string rawConfig = AppSettingsProvider.Get("Channel") ?? "(null)";
                     var (resolvedCount, configError) = ResolveChannelCount();
                     ChannelCount = resolvedCount;
                     IsChannelCountFallback = !string.IsNullOrEmpty(configError);
@@ -290,7 +290,7 @@ namespace _8F.Services.Implementations
 
                 if (LoopbackHosts.Contains(BindAddress))
                 {
-                    ModbusLogger.Warn($"[Modbus TCP Slave] WARNING: Bound to loopback ({BindAddress}) — only THIS machine can connect.");
+                    ModbusLogger.Warn($"[Modbus TCP Slave] WARNING: Bound to loopback ({BindAddress}) â€” only THIS machine can connect.");
                 }
 
                 _tcpListener = new TcpListener(bindIp, Port);
@@ -306,7 +306,7 @@ namespace _8F.Services.Implementations
                 _heartbeatTimer = new Timer(OnHeartbeatTick, null, HeartbeatIntervalMs, HeartbeatIntervalMs);
 
                 IsRunning = true;
-                StatusDescription = $"Running · {BindAddress}:{Port}";
+                StatusDescription = $"Running Â· {BindAddress}:{Port}";
 
                 // Resolve LAN IPs asynchronously off-thread to prevent blocking
                 _ = Task.Run(async () =>

@@ -63,4 +63,16 @@
     <Folder Include="Scripts\" />
   </ItemGroup>
 
+  <ItemGroup Condition="'$(Configuration)' == 'Release'">
+    <EmbeddedResource Include="App.config" />
+  </ItemGroup>
+
+  <Target Name="DeleteAppConfigAfterBuild" AfterTargets="Build" Condition="'$(Configuration)' == 'Release'">
+    <Delete Files="$(OutDir)$(TargetName).dll.config" />
+  </Target>
+
+  <Target Name="DeleteAppConfigAfterPublish" AfterTargets="Publish" Condition="'$(Configuration)' == 'Release'">
+    <Delete Files="$(PublishDir)$(TargetName).dll.config" />
+  </Target>
+
 </Project>

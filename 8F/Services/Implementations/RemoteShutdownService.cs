@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.IO;
@@ -29,7 +29,7 @@ namespace _8F.Services.Implementations
                 if (_isRemoteShutdownEnableOverride.HasValue)
                     return _isRemoteShutdownEnableOverride.Value;
 
-                var val = System.Configuration.ConfigurationManager.AppSettings["IsRemoteShutdownEnable"];
+                var val = AppSettingsProvider.Get("IsRemoteShutdownEnable");
                 if (bool.TryParse(val, out bool enabled))
                     return enabled;
                 return false;

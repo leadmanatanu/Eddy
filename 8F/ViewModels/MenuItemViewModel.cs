@@ -1,4 +1,4 @@
-using _8F.Models;
+﻿using _8F.Models;
 using _8F.Services;
 using _8F.Repositories;
 using Newtonsoft.Json;
@@ -66,7 +66,7 @@ namespace _8F.ViewModels
         public MainWindow? mainWindow { get; set; }
         private ConfigSnapshot? _menuBeforeSnap;
         public ObservableCollection<MenuItemViewModel> MenuItems { get; set; } = new();
-        public bool isRenewConfig = Convert.ToBoolean(System.Configuration.ConfigurationManager.AppSettings["isrenewconfig"]);
+        public bool isRenewConfig = Convert.ToBoolean(AppSettingsProvider.Get("isrenewconfig"));
         public ICommand Command
         {
             get

@@ -1,4 +1,4 @@
-using Newtonsoft.Json;
+﻿using Newtonsoft.Json;
 using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
@@ -487,7 +487,7 @@ namespace _8F.ViewModels
                 if (PortCOM == null) return false;
 
                 BalanceTest testCmd = new BalanceTest { FC = 17, CN = 0 };
-                bool isJson = Convert.ToBoolean(System.Configuration.ConfigurationManager.AppSettings["IsJSON"]);
+                bool isJson = Convert.ToBoolean(AppSettingsProvider.Get("IsJSON"));
 
                 if (isJson)
                 {

@@ -1,4 +1,4 @@
-using Newtonsoft.Json;
+﻿using Newtonsoft.Json;
 using Npgsql;
 using System;
 using System.Collections.Generic;
@@ -115,7 +115,7 @@ namespace _8F.Services
         private static Exception? _lastOpenException;
         public static string Code = string.Empty;
         public static bool IsJSON = false;
-        public static bool IsDisplayOnlyEnable = bool.TryParse(System.Configuration.ConfigurationManager.AppSettings["IsDisplayOnlyEnable"], out bool displayOnly) && displayOnly;
+        public static bool IsDisplayOnlyEnable = bool.TryParse(AppSettingsProvider.Get("IsDisplayOnlyEnable"), out bool displayOnly) && displayOnly;
         public static bool IsLogRequiredOnBalance = false;
         public static bool IsAutoEllipseActive = false;
         public static volatile bool IsClosing = false;
@@ -731,7 +731,7 @@ namespace _8F.Services
                 {
                     List<string> lines = new List<string>();
                     var FileName = "EddyLog_" + System.DateTime.Now.ToShortDateString();
-                    string FilePath = System.Configuration.ConfigurationManager.AppSettings["CSVPath"]?.ToString() + FileName + ".csv";
+                    string FilePath = AppSettingsProvider.Get("CSVPath")?.ToString() + FileName + ".csv";
                     if (!File.Exists(FilePath))
                     {
                         string line = "TimeStamp,Code,Operator Name,Result";

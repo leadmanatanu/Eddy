@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Configuration;
 using System.IO;
@@ -56,7 +56,12 @@ namespace _8F.Repositories
 
         public static string ResolveConnectionString()
         {
-            // Priority 1: Check encrypted config.key / Config.txt override
+            // Priority 1: App.config / 8F.dll.config ConnectionString setting
+            string? appConfig = AppSettingsProvider.Get("ConnectionString");
+            if (!string.IsNullOrWhiteSpace(appConfig))
+                return appConfig;
+
+            // Priority 2: Check encrypted config.key / Config.txt override
             try
             {
                 string? overrideCs = TryReadEncryptedConfigOverride();
@@ -68,15 +73,10 @@ namespace _8F.Repositories
                 System.Diagnostics.Debug.WriteLine($"[DbConnectionProvider] Encrypted config check warning: {ex.Message}");
             }
 
-            // Priority 2: Environment variable override
+            // Priority 3: Environment variable override
             string? env = Environment.GetEnvironmentVariable("EDDY_DB_CONNECTION_STRING");
             if (!string.IsNullOrWhiteSpace(env))
                 return env;
-
-            // Priority 3: App.config ConnectionString setting
-            string? appConfig = ConfigurationManager.AppSettings["ConnectionString"];
-            if (!string.IsNullOrWhiteSpace(appConfig))
-                return appConfig;
 
             // Priority 4: Default fallback pointing to 8F database
             return "Host=localhost;Port=5432;Username=postgres;Password=aryan123;Database=8F;Pooling=true;Minimum Pool Size=2;Maximum Pool Size=20;";

@@ -125,3 +125,7 @@ d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.csproj.Up2Date
 d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.dll
 d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.pdb
 d:\New folder\Eddy\8F\obj\Debug\net8.0-windows\8F.genruntimeconfig.cache
+D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\DeveloperPasswordDialog.baml
+D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\DeveloperSettingsWindow.baml
+D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\DeveloperPasswordDialog.g.cs
+D:\New folder\Eddy\8F\obj\Debug\net8.0-windows\Views\DeveloperSettingsWindow.g.cs

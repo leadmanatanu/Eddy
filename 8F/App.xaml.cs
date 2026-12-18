@@ -1,9 +1,11 @@
 using System;
+using System.Collections.Generic;
 using System.Configuration;
 using System.Data;
 using System.IO;
 using System.Threading.Tasks;
 using System.Windows;
+using System.Windows.Input;
 using _8F.Auth;
 using _8F.Views;
 
@@ -27,10 +29,106 @@ namespace _8F
             };
         }
 
+        private static bool _isDeveloperModeOpen;
+        private static readonly HashSet<Key> _pressedKeys = new();
+
+        private static Key ResolveKey(KeyEventArgs e) =>
+            e.Key == Key.System ? e.SystemKey :
+            e.Key == Key.ImeProcessed ? e.ImeProcessedKey : e.Key;
+
+        private static void OnGlobalPreviewKeyDown(object sender, KeyEventArgs e)
+        {
+            Key key = ResolveKey(e);
+            if (e.IsRepeat)
+                return;
+
+            _pressedKeys.Add(key);
+
+            if (_isDeveloperModeOpen)
+                return;
+
+            if ((Keyboard.Modifiers & ModifierKeys.Control) != 0 &&
+                (key == Key.Q ) &&
+                _pressedKeys.Contains(Key.Q))
+            {
+                e.Handled = true;
+                _pressedKeys.Clear();
+                OpenDeveloperMode(sender as Window);
+            }
+        }
+
+        private static void OnGlobalPreviewKeyUp(object sender, KeyEventArgs e)
+        {
+            _pressedKeys.Remove(ResolveKey(e));
+        }
+
+        private static void OpenDeveloperMode(Window? owner = null)
+        {
+            if (_isDeveloperModeOpen)
+                return;
+
+            _isDeveloperModeOpen = true;
+            try
+            {
+                var pwdDlg = new DeveloperPasswordDialog();
+                if (owner != null && owner.IsVisible)
+                {
+                    pwdDlg.Owner = owner;
+                    pwdDlg.WindowStartupLocation = WindowStartupLocation.CenterOwner;
+                }
+
+                if (pwdDlg.ShowDialog() == true)
+                {
+                    var settingsWin = new DeveloperSettingsWindow();
+                    if (owner != null && owner.IsVisible)
+                    {
+                        settingsWin.Owner = owner;
+                        settingsWin.WindowStartupLocation = WindowStartupLocation.CenterOwner;
+                    }
+
+                    settingsWin.ShowDialog();
+                }
+            }
+            finally
+            {
+                _isDeveloperModeOpen = false;
+            }
+        }
+
         protected override async void OnStartup(StartupEventArgs e)
         {
+#if !DEBUG
+            ShutdownMode = ShutdownMode.OnExplicitShutdown;
+            if (!EncryptedSettingsStore.TryLoad(out var encryptedSettings, out _))
+            {
+                base.OnStartup(e);
+                MessageBox.Show(
+                    "Settings file is missing or was modified. Developer access is required.",
+                    "Settings Error",
+                    MessageBoxButton.OK,
+                    MessageBoxImage.Warning);
+
+                OpenDeveloperMode();
+                Shutdown();
+                return;
+            }
+
+            AppSettingsProvider.Initialize(encryptedSettings);
+#endif
             base.OnStartup(e);
             ShutdownMode = ShutdownMode.OnExplicitShutdown;
+
+            EventManager.RegisterClassHandler(
+                typeof(Window),
+                Keyboard.PreviewKeyDownEvent,
+                new KeyEventHandler(OnGlobalPreviewKeyDown),
+                handledEventsToo: true);
+            EventManager.RegisterClassHandler(
+                typeof(Window),
+                Keyboard.PreviewKeyUpEvent,
+                new KeyEventHandler(OnGlobalPreviewKeyUp),
+                handledEventsToo: true);
+            Deactivated += (_, _) => _pressedKeys.Clear();
 
             // 1. Database Connection & Schema Migration
             try
@@ -46,6 +144,7 @@ namespace _8F
                     MessageBoxButton.OK,
                     MessageBoxImage.Error);
 
+                OpenDeveloperMode();
                 Shutdown();
                 return;
             }
@@ -127,7 +226,7 @@ namespace _8F
         {
             try
             {
-                string? showNotice = ConfigurationManager.AppSettings["ShowLastChangeOnOperatorLogin"];
+                string? showNotice = AppSettingsProvider.Get("ShowLastChangeOnOperatorLogin");
                 if (showNotice != null && showNotice.Equals("false", StringComparison.OrdinalIgnoreCase))
                     return;
 

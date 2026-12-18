@@ -1,4 +1,4 @@
-using _8F.Models;
+﻿using _8F.Models;
 using _8F.Services;
 using _8F.Repositories;
 using _8F.Helpers;
@@ -92,7 +92,7 @@ namespace _8F
 
         private static bool GetConfigBool(string key, bool defaultValue = true)
         {
-            string? val = System.Configuration.ConfigurationManager.AppSettings[key];
+            string? val = AppSettingsProvider.Get(key);
             if (string.IsNullOrWhiteSpace(val)) return defaultValue;
             if (string.Equals(val.Trim(), "false", StringComparison.OrdinalIgnoreCase) ||
                 string.Equals(val.Trim(), "fasle", StringComparison.OrdinalIgnoreCase) ||
@@ -110,14 +110,14 @@ namespace _8F
 
         private static int GetConfigInt(string key, int defaultValue = 5020)
         {
-            string? val = System.Configuration.ConfigurationManager.AppSettings[key];
+            string? val = AppSettingsProvider.Get(key);
             if (string.IsNullOrWhiteSpace(val)) return defaultValue;
             return int.TryParse(val, out int result) ? result : defaultValue;
         }
 
-        bool isRenewConfig = Convert.ToBoolean(System.Configuration.ConfigurationManager.AppSettings["isrenewconfig"]);
-        bool isTestLogOff = Convert.ToBoolean(System.Configuration.ConfigurationManager.AppSettings["IsTestLogOff"]);
-        bool isTxStrengthEnabled = Convert.ToBoolean(System.Configuration.ConfigurationManager.AppSettings["IsTxStrengthEnable"]);
+        bool isRenewConfig = Convert.ToBoolean(AppSettingsProvider.Get("isrenewconfig"));
+        bool isTestLogOff = Convert.ToBoolean(AppSettingsProvider.Get("IsTestLogOff"));
+        bool isTxStrengthEnabled = Convert.ToBoolean(AppSettingsProvider.Get("IsTxStrengthEnable"));
 
         // Config-driven feature toggle fields (WithDb / WithFile)
         public bool isOpenWithDb = GetConfigBool("IsOpenWithDb", GetConfigBool("isOpenDbEbable", true));
@@ -218,7 +218,7 @@ namespace _8F
             //DeviceCOM.Test();
             if (imgLogo.Visibility == Visibility.Visible)
             {
-                string? LogoPath = System.Configuration.ConfigurationManager.AppSettings["LogoPath"];
+                string? LogoPath = AppSettingsProvider.Get("LogoPath");
                 if (!string.IsNullOrEmpty(LogoPath))
                 {
                     imgLogo.Source = new BitmapImage(new Uri(LogoPath));
@@ -234,21 +234,21 @@ namespace _8F
             //File.AppendAllLines(FilePath, lines);
             //var FileName = System.DateTime.Now.ToString();
 
-            WebPage = System.Configuration.ConfigurationManager.AppSettings["WebPage"] ?? string.Empty;
-            DeviceCOM.IsJSON = Convert.ToBoolean(System.Configuration.ConfigurationManager.AppSettings["IsJSON"]);
-            DeviceCOM.IsLogRequiredOnBalance = Convert.ToBoolean(System.Configuration.ConfigurationManager.AppSettings["IsLogRequiredOnBalance"]);
-            ScreenId = Convert.ToInt32(System.Configuration.ConfigurationManager.AppSettings["ScreenId"]);
-            BoxSize1 = Convert.ToInt32(System.Configuration.ConfigurationManager.AppSettings["BoxSize1"]);
-            BoxSize2 = Convert.ToInt32(System.Configuration.ConfigurationManager.AppSettings["BoxSize2"]);
-            BoxSize3 = Convert.ToInt32(System.Configuration.ConfigurationManager.AppSettings["BoxSize3"]);
-            BoxSize4 = Convert.ToInt32(System.Configuration.ConfigurationManager.AppSettings["BoxSize4"]);
-            FrequencyNo = Convert.ToInt32(System.Configuration.ConfigurationManager.AppSettings["FrequencyNo"]);
-            var LogEnabled = Convert.ToBoolean(System.Configuration.ConfigurationManager.AppSettings["LogEnable"]);
-            modeApp = Convert.ToInt16(System.Configuration.ConfigurationManager.AppSettings["AppMode"]);
-            CodeReadGapInMS = Convert.ToInt16(System.Configuration.ConfigurationManager.AppSettings["CodeReadGapInMS"]);
+            WebPage = AppSettingsProvider.Get("WebPage") ?? string.Empty;
+            DeviceCOM.IsJSON = Convert.ToBoolean(AppSettingsProvider.Get("IsJSON"));
+            DeviceCOM.IsLogRequiredOnBalance = Convert.ToBoolean(AppSettingsProvider.Get("IsLogRequiredOnBalance"));
+            ScreenId = Convert.ToInt32(AppSettingsProvider.Get("ScreenId"));
+            BoxSize1 = Convert.ToInt32(AppSettingsProvider.Get("BoxSize1"));
+            BoxSize2 = Convert.ToInt32(AppSettingsProvider.Get("BoxSize2"));
+            BoxSize3 = Convert.ToInt32(AppSettingsProvider.Get("BoxSize3"));
+            BoxSize4 = Convert.ToInt32(AppSettingsProvider.Get("BoxSize4"));
+            FrequencyNo = Convert.ToInt32(AppSettingsProvider.Get("FrequencyNo"));
+            var LogEnabled = Convert.ToBoolean(AppSettingsProvider.Get("LogEnable"));
+            modeApp = Convert.ToInt16(AppSettingsProvider.Get("AppMode"));
+            CodeReadGapInMS = Convert.ToInt16(AppSettingsProvider.Get("CodeReadGapInMS"));
             if (modeApp == 1)
             {
-                mode = Convert.ToInt16(System.Configuration.ConfigurationManager.AppSettings["Mode"]);
+                mode = Convert.ToInt16(AppSettingsProvider.Get("Mode"));
             }
             if (!LogEnabled)
             {
@@ -320,12 +320,12 @@ namespace _8F
                 ModbusLogger.Info("[Modbus TCP Slave] Server is NOT started: 'IsModbusServerEnable' is set to false in App.config.");
             }
 
-            factor = double.TryParse(System.Configuration.ConfigurationManager.AppSettings["Factor"], out var f) && f > 0 ? f : 1.0;
-            DeviceCOM.DefaultWidth = Convert.ToInt16(System.Configuration.ConfigurationManager.AppSettings["Width"]);
-            DeviceCOM.DefaultHeight = Convert.ToInt16(System.Configuration.ConfigurationManager.AppSettings["Height"]);
-            DeviceCOM.DefaultWidth_O = Convert.ToInt16(System.Configuration.ConfigurationManager.AppSettings["Width_O"]);
-            DeviceCOM.DefaultHeight_O = Convert.ToInt16(System.Configuration.ConfigurationManager.AppSettings["Height_O"]);
-            DeviceCOM.DefaultAngel_O = Convert.ToInt16(System.Configuration.ConfigurationManager.AppSettings["Angel_O"]);
+            factor = double.TryParse(AppSettingsProvider.Get("Factor"), out var f) && f > 0 ? f : 1.0;
+            DeviceCOM.DefaultWidth = Convert.ToInt16(AppSettingsProvider.Get("Width"));
+            DeviceCOM.DefaultHeight = Convert.ToInt16(AppSettingsProvider.Get("Height"));
+            DeviceCOM.DefaultWidth_O = Convert.ToInt16(AppSettingsProvider.Get("Width_O"));
+            DeviceCOM.DefaultHeight_O = Convert.ToInt16(AppSettingsProvider.Get("Height_O"));
+            DeviceCOM.DefaultAngel_O = Convert.ToInt16(AppSettingsProvider.Get("Angel_O"));
 
             if (modeApp == 1)
             {
@@ -335,14 +335,14 @@ namespace _8F
             {
                 el11.Visibility = Visibility.Hidden;
             }
-            CommunicationType = int.TryParse(System.Configuration.ConfigurationManager.AppSettings["CommunicationType"], out var ct) ? ct : 0;
-            int baudRate = int.TryParse(System.Configuration.ConfigurationManager.AppSettings["BaudRate"], out var br) && br > 0 ? br : 115200;
-            string portName = !string.IsNullOrWhiteSpace(System.Configuration.ConfigurationManager.AppSettings["PortName"])
-                ? System.Configuration.ConfigurationManager.AppSettings["PortName"]!
+            CommunicationType = int.TryParse(AppSettingsProvider.Get("CommunicationType"), out var ct) ? ct : 0;
+            int baudRate = int.TryParse(AppSettingsProvider.Get("BaudRate"), out var br) && br > 0 ? br : 115200;
+            string portName = !string.IsNullOrWhiteSpace(AppSettingsProvider.Get("PortName"))
+                ? AppSettingsProvider.Get("PortName")!
                 : "COM1";
 
-            string IpAddress = System.Configuration.ConfigurationManager.AppSettings["IP"] ?? string.Empty;
-            int Port = int.TryParse(System.Configuration.ConfigurationManager.AppSettings["Port"], out var pt) && pt > 0 ? pt : 5000;
+            string IpAddress = AppSettingsProvider.Get("IP") ?? string.Empty;
+            int Port = int.TryParse(AppSettingsProvider.Get("Port"), out var pt) && pt > 0 ? pt : 5000;
 
             DeviceCOM.ConnectionString = DbConnectionProvider.ConnectionString;
 
@@ -394,7 +394,7 @@ namespace _8F
 
             InitialGraphData(true);
 
-            var CodePortName = Convert.ToString(System.Configuration.ConfigurationManager.AppSettings["CodePortName"]);
+            var CodePortName = Convert.ToString(AppSettingsProvider.Get("CodePortName"));
             if (!string.IsNullOrEmpty(CodePortName) && !CodePortName.Equals("NONE", StringComparison.OrdinalIgnoreCase))
             {
                 try
@@ -427,7 +427,7 @@ namespace _8F
             if (portCOM != null)
             {
                 Status status = new Status() { FC = 23 };
-                var IsJSON = Convert.ToBoolean(System.Configuration.ConfigurationManager.AppSettings["IsJSON"]);
+                var IsJSON = Convert.ToBoolean(AppSettingsProvider.Get("IsJSON"));
                 if (IsJSON)
                 {
                     rat = portCOM.GetSystemStatus(JsonConvert.SerializeObject(status));
@@ -465,7 +465,7 @@ namespace _8F
 
         public static bool IsExitOnNoResponseEnabled()
         {
-            var value = System.Configuration.ConfigurationManager.AppSettings["ExitOnNoResponse"];
+            var value = AppSettingsProvider.Get("ExitOnNoResponse");
             return !string.Equals(value?.Trim(), "false", StringComparison.OrdinalIgnoreCase);
         }
 
@@ -766,7 +766,7 @@ namespace _8F
                 else
                 {
                     string timeStr = latest.ChangedAt.ToLocalTime().ToString("dd-MMM-yyyy HH:mm");
-                    txtLastChange.Text = $"Last change: {timeStr} ({latest.ChangedByRole}) – {latest.Area}: {latest.Summary}";
+                    txtLastChange.Text = $"Last change: {timeStr} ({latest.ChangedByRole}) â€“ {latest.Area}: {latest.Summary}";
                     txtLastChange.Tag = latest;
                 }
             }
@@ -830,7 +830,7 @@ namespace _8F
             try
             {
                 bool isValidationRequired = false;
-                string? isValStr = System.Configuration.ConfigurationManager.AppSettings["IsMachineValidationRequired"];
+                string? isValStr = AppSettingsProvider.Get("IsMachineValidationRequired");
                 if (!string.IsNullOrEmpty(isValStr) && bool.TryParse(isValStr, out bool req))
                 {
                     isValidationRequired = req;
@@ -1202,7 +1202,7 @@ namespace _8F
                                     BalanceTest balanceTest = new BalanceTest() { FC = 17, CN = 0 };
 
                                     bool rat = false;
-                                    var IsJSON = Convert.ToBoolean(System.Configuration.ConfigurationManager.AppSettings["IsJSON"]);
+                                    var IsJSON = Convert.ToBoolean(AppSettingsProvider.Get("IsJSON"));
 
                                     if (portCOM != null)
                                     {
@@ -1343,7 +1343,7 @@ namespace _8F
         {
             var serial = portCOM?.GetSeialNumber();
             if (serial == null) return;
-            string configSerial = System.Configuration.ConfigurationManager.AppSettings["SerialNumber"] ?? string.Empty;
+            string configSerial = AppSettingsProvider.Get("SerialNumber") ?? string.Empty;
 
             IsSerialmatch = _licensingService.ValidateSerialNumber(serial.S1, serial.S2, serial.S, configSerial);
 
@@ -1885,7 +1885,7 @@ namespace _8F
                 FrequencyCount frequencyCount = new FrequencyCount() { FC = 1, C = FrequencyNo, NC = chNo };
                 Mode _mode = new Mode() { FC = 2, M = 0 };
 
-                var IsJSON = Convert.ToBoolean(System.Configuration.ConfigurationManager.AppSettings["IsJSON"]);
+                var IsJSON = Convert.ToBoolean(AppSettingsProvider.Get("IsJSON"));
                 if (IsJSON)
                 {
                     portCOM.WriteData(JsonConvert.SerializeObject(frequencyCount));
@@ -2114,7 +2114,7 @@ namespace _8F
                         bool rat1 = false;
                         bool rat2 = false;
 
-                        var IsJSON = Convert.ToBoolean(System.Configuration.ConfigurationManager.AppSettings["IsJSON"]);
+                        var IsJSON = Convert.ToBoolean(AppSettingsProvider.Get("IsJSON"));
                         if (IsJSON)
                         {
                             rat1 = portCOM.WriteData(JsonConvert.SerializeObject(frequencyWrite));
@@ -2564,7 +2564,7 @@ namespace _8F
                 BalanceTest balanceTest = new BalanceTest() { FC = 16, CN = ChId };
 
                 bool rat = false;
-                var IsJSON = Convert.ToBoolean(System.Configuration.ConfigurationManager.AppSettings["IsJSON"]);
+                var IsJSON = Convert.ToBoolean(AppSettingsProvider.Get("IsJSON"));
                 if (IsJSON)
                 {
                     rat = portCOM.WriteData(JsonConvert.SerializeObject(balanceTest));
@@ -2615,7 +2615,7 @@ namespace _8F
                 BalanceTest balanceTest = new BalanceTest() { FC = 17, CN = ChId };
 
                 bool rat = false;
-                var IsJSON = Convert.ToBoolean(System.Configuration.ConfigurationManager.AppSettings["IsJSON"]);
+                var IsJSON = Convert.ToBoolean(AppSettingsProvider.Get("IsJSON"));
 
                 if (IsJSON)
                 {
@@ -2767,7 +2767,7 @@ namespace _8F
                     Status exitData = new Status() { FC = 24 };
 
                     bool rat = false;
-                    var IsJSON = Convert.ToBoolean(System.Configuration.ConfigurationManager.AppSettings["IsJSON"]);
+                    var IsJSON = Convert.ToBoolean(AppSettingsProvider.Get("IsJSON"));
 
                     if (IsJSON)
                     {
@@ -3242,7 +3242,7 @@ namespace _8F
             }
             else
             {
-                var IsReNewConfig = Convert.ToBoolean(System.Configuration.ConfigurationManager.AppSettings["IsReNewConfig"]);
+                var IsReNewConfig = Convert.ToBoolean(AppSettingsProvider.Get("IsReNewConfig"));
                 if (IsReNewConfig)
                 {
                     partConfigReNew = new PartConfigReNew();
@@ -3284,7 +3284,7 @@ namespace _8F
             Status status = new Status() { FC = 18 };
 
             bool rat = false;
-            var IsJSON = Convert.ToBoolean(System.Configuration.ConfigurationManager.AppSettings["IsJSON"]);
+            var IsJSON = Convert.ToBoolean(AppSettingsProvider.Get("IsJSON"));
 
             if (IsJSON)
             {
@@ -3319,7 +3319,7 @@ namespace _8F
                         BalanceTest balanceTest = new BalanceTest() { FC = 16, CN = 0 };
 
                         bool rat = false;
-                        var IsJSON = Convert.ToBoolean(System.Configuration.ConfigurationManager.AppSettings["IsJSON"]);
+                        var IsJSON = Convert.ToBoolean(AppSettingsProvider.Get("IsJSON"));
                         if (IsJSON)
                         {
                             rat = portCOM.WriteData(JsonConvert.SerializeObject(balanceTest));
@@ -3350,7 +3350,7 @@ namespace _8F
 
                     lblCode.Content = "";
                 }
-                else if (e.Key == Key.R)
+                else if (e.Key == Key.R && (Keyboard.Modifiers & ModifierKeys.Control) == 0)
                 {
                     if (!AppServices.AuthService.Can(Permission.ResetCounter))
                     {
@@ -3393,7 +3393,7 @@ namespace _8F
                         BalanceTest balanceTest = new BalanceTest() { FC = 17, CN = 0 };
 
                         bool rat = false;
-                        var IsJSON = Convert.ToBoolean(System.Configuration.ConfigurationManager.AppSettings["IsJSON"]);
+                        var IsJSON = Convert.ToBoolean(AppSettingsProvider.Get("IsJSON"));
 
                         if (IsJSON)
                         {
