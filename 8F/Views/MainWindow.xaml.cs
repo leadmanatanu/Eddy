@@ -1378,6 +1378,24 @@ namespace _8F
                 brStatus.Background = new SolidColorBrush(Colors.Green);
             }
 
+            int pendingCh = DeviceCOM.PendingAutoSwitchChannel;
+            if (pendingCh != 0 && (pendingCh < 1 || pendingCh > chNo))
+            {
+                DeviceCOM.PendingAutoSwitchChannel = 0;
+            }
+            else if (pendingCh >= 1 && pendingCh <= chNo &&
+                !DeviceCOM.IsSystemBusy &&
+                !DeviceCOM.IsBalanceBusyEnable &&
+                !DeviceCOM.IsResponseClearRequired &&
+                !DeviceCOM.IsAutoEllipseActive &&
+                !_isCoilErrorPopupOpen &&
+                !MenuItemViewModel.IsFileOpBusy &&
+                !System.Windows.Interop.ComponentDispatcher.IsThreadModal)
+            {
+                DeviceCOM.PendingAutoSwitchChannel = 0;
+                SelectChannel(pendingCh);
+            }
+
             if (DeviceCOM.IsResponseRefreshRequired)
             {
                 RefreshResponse();
@@ -2528,24 +2546,40 @@ namespace _8F
             // Preserves running ChannelCount (chNo) and AppMode (modeApp)
         }
 
+        public void SelectChannel(int chId)
+        {
+            if (chId < 1 || chId > chNo) return;
+            var currentChannel = DeviceCOM.channelDatas.FirstOrDefault(c => c.IsSeleted == true);
+            if (currentChannel?.Id == chId) return;
+
+            if (currentChannel != null) currentChannel.IsSeleted = false;
+            var nextCh = DeviceCOM.channelDatas.FirstOrDefault(c => c.Id == chId);
+            if (nextCh != null) nextCh.IsSeleted = true;
+
+            btnCh1.Background = new SolidColorBrush(Colors.DarkGray);
+            btnCh2.Background = new SolidColorBrush(Colors.DarkGray);
+            btnCh3.Background = new SolidColorBrush(Colors.DarkGray);
+            btnCh4.Background = new SolidColorBrush(Colors.DarkGray);
+            Border? selectedBtn = chId switch
+            {
+                1 => btnCh1,
+                2 => btnCh2,
+                3 => btnCh3,
+                4 => btnCh4,
+                _ => null
+            };
+            if (selectedBtn != null) selectedBtn.Background = new SolidColorBrush(Colors.Green);
+
+            CurrentProfile.SwitchActiveChannel(chId);
+            ImplementChanges(1);
+            DeviceCOM.IsResponseRefreshRequired = true;
+        }
+
         private void btnCh_Click(object sender, RoutedEventArgs e)
         {
-            var chId = Convert.ToUInt32(((Border)sender).Tag);
-            var currentChannel = DeviceCOM.channelDatas.FirstOrDefault(c => c.IsSeleted == true);
-            if (currentChannel?.Id != chId)
-            {
-                if (currentChannel != null) currentChannel.IsSeleted = false;
-                var nextCh = DeviceCOM.channelDatas.FirstOrDefault(c => c.Id == chId);
-                if (nextCh != null) nextCh.IsSeleted = true;
-                btnCh1.Background = new SolidColorBrush(Colors.DarkGray);
-                btnCh2.Background = new SolidColorBrush(Colors.DarkGray);
-                btnCh3.Background = new SolidColorBrush(Colors.DarkGray);
-                btnCh4.Background = new SolidColorBrush(Colors.DarkGray);
-                ((Border)sender).Background = new SolidColorBrush(Colors.Green);
-                CurrentProfile.SwitchActiveChannel((int)chId);
-                ImplementChanges(1);
-                DeviceCOM.IsResponseRefreshRequired = true;
-            }
+            DeviceCOM.PendingAutoSwitchChannel = 0;
+            var chId = Convert.ToInt32(((Border)sender).Tag);
+            SelectChannel(chId);
         }
 
         private void btnBalance_Click(object sender, RoutedEventArgs e)

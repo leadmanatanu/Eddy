@@ -27,6 +27,7 @@
           "ex": 0.0,
           "ey": 0.0,
           "angel": 30.0,
+          "isLocked": false,
           "ellipses": [
             {
               "Id": 1,
@@ -34,7 +35,8 @@
               "width": 130.0,
               "ex": 0.0,
               "ey": 0.0,
-              "angel": 30.0
+              "angel": 30.0,
+              "isLocked": false
             }
           ],
           "height_O": 650.0,
@@ -57,6 +59,7 @@
           "ex": 0.0,
           "ey": 0.0,
           "angel": 30.0,
+          "isLocked": false,
           "ellipses": [
             {
               "Id": 1,
@@ -64,7 +67,8 @@
               "width": 130.0,
               "ex": 0.0,
               "ey": 0.0,
-              "angel": 30.0
+              "angel": 30.0,
+              "isLocked": false
             }
           ],
           "height_O": 650.0,
@@ -87,6 +91,7 @@
           "ex": 0.0,
           "ey": 0.0,
           "angel": 30.0,
+          "isLocked": false,
           "ellipses": [
             {
               "Id": 1,
@@ -94,7 +99,8 @@
               "width": 130.0,
               "ex": 0.0,
               "ey": 0.0,
-              "angel": 30.0
+              "angel": 30.0,
+              "isLocked": false
             }
           ],
           "height_O": 650.0,
@@ -117,6 +123,7 @@
           "ex": 0.0,
           "ey": 0.0,
           "angel": 30.0,
+          "isLocked": false,
           "ellipses": [
             {
               "Id": 1,
@@ -124,7 +131,8 @@
               "width": 130.0,
               "ex": 0.0,
               "ey": 0.0,
-              "angel": 30.0
+              "angel": 30.0,
+              "isLocked": false
             }
           ],
           "height_O": 650.0,
@@ -147,6 +155,7 @@
           "ex": 0.0,
           "ey": 0.0,
           "angel": 30.0,
+          "isLocked": false,
           "ellipses": [
             {
               "Id": 1,
@@ -154,7 +163,8 @@
               "width": 130.0,
               "ex": 0.0,
               "ey": 0.0,
-              "angel": 30.0
+              "angel": 30.0,
+              "isLocked": false
             }
           ],
           "height_O": 650.0,
@@ -177,6 +187,7 @@
           "ex": 0.0,
           "ey": 0.0,
           "angel": 30.0,
+          "isLocked": false,
           "ellipses": [
             {
               "Id": 1,
@@ -184,7 +195,8 @@
               "width": 130.0,
               "ex": 0.0,
               "ey": 0.0,
-              "angel": 30.0
+              "angel": 30.0,
+              "isLocked": false
             }
           ],
           "height_O": 650.0,
@@ -207,6 +219,7 @@
           "ex": 0.0,
           "ey": 0.0,
           "angel": 30.0,
+          "isLocked": false,
           "ellipses": [
             {
               "Id": 1,
@@ -214,7 +227,8 @@
               "width": 130.0,
               "ex": 0.0,
               "ey": 0.0,
-              "angel": 30.0
+              "angel": 30.0,
+              "isLocked": false
             }
           ],
           "height_O": 650.0,
@@ -237,6 +251,7 @@
           "ex": 0.0,
           "ey": 0.0,
           "angel": 30.0,
+          "isLocked": false,
           "ellipses": [
             {
               "Id": 1,
@@ -244,7 +259,8 @@
               "width": 130.0,
               "ex": 0.0,
               "ey": 0.0,
-              "angel": 30.0
+              "angel": 30.0,
+              "isLocked": false
             }
           ],
           "height_O": 650.0,
@@ -274,6 +290,7 @@
           "ex": 0.0,
           "ey": 0.0,
           "angel": 30.0,
+          "isLocked": false,
           "ellipses": [
             {
               "Id": 1,
@@ -281,7 +298,8 @@
               "width": 140.0,
               "ex": 0.0,
               "ey": 0.0,
-              "angel": 30.0
+              "angel": 30.0,
+              "isLocked": false
             }
           ],
           "height_O": 650.0,
@@ -304,6 +322,7 @@
           "ex": 0.0,
           "ey": 0.0,
           "angel": 30.0,
+          "isLocked": false,
           "ellipses": [
             {
               "Id": 1,
@@ -311,7 +330,8 @@
               "width": 140.0,
               "ex": 0.0,
               "ey": 0.0,
-              "angel": 30.0
+              "angel": 30.0,
+              "isLocked": false
             }
           ],
           "height_O": 650.0,
@@ -334,6 +354,7 @@
           "ex": 0.0,
           "ey": 0.0,
           "angel": 30.0,
+          "isLocked": false,
           "ellipses": [
             {
               "Id": 1,
@@ -341,7 +362,8 @@
               "width": 140.0,
               "ex": 0.0,
               "ey": 0.0,
-              "angel": 30.0
+              "angel": 30.0,
+              "isLocked": false
             }
           ],
           "height_O": 650.0,
@@ -364,6 +386,7 @@
           "ex": 0.0,
           "ey": 0.0,
           "angel": 30.0,
+          "isLocked": false,
           "ellipses": [
             {
               "Id": 1,
@@ -371,7 +394,8 @@
               "width": 140.0,
               "ex": 0.0,
               "ey": 0.0,
-              "angel": 30.0
+              "angel": 30.0,
+              "isLocked": false
             }
           ],
           "height_O": 650.0,
@@ -394,6 +418,7 @@
           "ex": 0.0,
           "ey": 0.0,
           "angel": 30.0,
+          "isLocked": false,
           "ellipses": [
             {
               "Id": 1,
@@ -401,7 +426,8 @@
               "width": 140.0,
               "ex": 0.0,
               "ey": 0.0,
-              "angel": 30.0
+              "angel": 30.0,
+              "isLocked": false
             }
           ],
           "height_O": 650.0,
@@ -424,6 +450,7 @@
           "ex": 0.0,
           "ey": 0.0,
           "angel": 30.0,
+          "isLocked": false,
           "ellipses": [
             {
               "Id": 1,
@@ -431,7 +458,8 @@
               "width": 140.0,
               "ex": 0.0,
               "ey": 0.0,
-              "angel": 30.0
+              "angel": 30.0,
+              "isLocked": false
             }
           ],
           "height_O": 650.0,
@@ -454,6 +482,7 @@
           "ex": 0.0,
           "ey": 0.0,
           "angel": 30.0,
+          "isLocked": false,
           "ellipses": [
             {
               "Id": 1,
@@ -461,7 +490,8 @@
               "width": 140.0,
               "ex": 0.0,
               "ey": 0.0,
-              "angel": 30.0
+              "angel": 30.0,
+              "isLocked": false
             }
           ],
           "height_O": 650.0,
@@ -484,6 +514,7 @@
           "ex": 0.0,
           "ey": 0.0,
           "angel": 30.0,
+          "isLocked": false,
           "ellipses": [
             {
               "Id": 1,
@@ -491,7 +522,8 @@
               "width": 140.0,
               "ex": 0.0,
               "ey": 0.0,
-              "angel": 30.0
+              "angel": 30.0,
+              "isLocked": false
             }
           ],
           "height_O": 650.0,

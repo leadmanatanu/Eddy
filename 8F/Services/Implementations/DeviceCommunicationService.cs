@@ -24,6 +24,7 @@ namespace _8F.Services
         public static List<ChannelData> channelDatas = new();
         public static List<Response> responses = new();
         public static bool IsResponseRefreshRequired = false;
+        public static volatile int PendingAutoSwitchChannel = 0;
         public static bool IsBalanceAll = false;
         public static bool IsBalanceBusyEnable = false;
         public static bool IsBalanceCoilError = false;
@@ -433,6 +434,10 @@ namespace _8F.Services
                                     cnt.ResultCount = cnt.ResultOkCount + cnt.ResultOkNotCount;
                                 }
                                 IsResponseRefreshRequired = true;
+                                if (res.CN >= 1 && res.CN <= ChannelNo)
+                                {
+                                    PendingAutoSwitchChannel = res.CN;
+                                }
 
                                 if (!string.IsNullOrEmpty(Code))
                                 {
@@ -558,6 +563,10 @@ namespace _8F.Services
                                     cnt.ResultCount = cnt.ResultOkCount + cnt.ResultOkNotCount;
                                 }
                                 IsResponseRefreshRequired = true;
+                                if (res.CN >= 1 && res.CN <= ChannelNo)
+                                {
+                                    PendingAutoSwitchChannel = res.CN;
+                                }
 
                                 if (!string.IsNullOrEmpty(Code))
                                 {
